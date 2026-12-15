@@ -1,5 +1,5 @@
-import { InformationCircleIcon } from '@heroicons/react/outline'
-import { ChartBarIcon } from '@heroicons/react/outline'
+import { InformationCircleIcon } from '@heroicons/react/24/outline'
+import { ChartBarIcon } from '@heroicons/react/24/outline'
 import { useState, useEffect } from 'react'
 import { Alert } from './components/alerts/Alert'
 import { Grid } from './components/grid/Grid'
@@ -132,7 +132,7 @@ function App() {
                 float: 'left',
               }}
             />
-            <h1 className="text-xl font-bold">
+            <h1 className="text-xl leading-7 font-bold">
               <span style={{ fontSize: '1.2em' }}>
                 <span style={{ fontWeight: 400 }}>unfolding</span>
                 <span style={{ color: '#31ADE3' }}>Word</span>le
@@ -150,7 +150,7 @@ function App() {
             </h1>
           </a>
           <p
-            className="text-sm italic tracking-wider grow"
+            className="text-sm leading-5 italic tracking-wider grow"
             style={{ fontSize: '0.91em' }}
           >
             A Daily Bible Word Game
@@ -158,10 +158,12 @@ function App() {
         </div>
         <InformationCircleIcon
           className="h-6 w-6 cursor-pointer"
+          strokeWidth={2}
           onClick={() => setIsInfoModalOpen(true)}
         />
         <ChartBarIcon
           className="h-6 w-6 cursor-pointer"
+          strokeWidth={2}
           onClick={() => setIsStatsModalOpen(true)}
         />
       </div>
@@ -195,7 +197,7 @@ function App() {
 
       <button
         type="button"
-        className="mx-auto mt-8 flex items-center px-2.5 py-1.5 border border-transparent text-xs font-medium rounded text-indigo-700 bg-indigo-100 hover:bg-indigo-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 select-none"
+        className="mx-auto mt-8 flex items-center px-2.5 py-1.5 border border-transparent text-xs font-medium rounded-sm text-indigo-700 bg-indigo-100 hover:bg-indigo-200 focus:outline-hidden focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 select-none"
         onClick={() => setIsAboutModalOpen(true)}
       >
         About this game
