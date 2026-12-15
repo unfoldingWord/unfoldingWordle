@@ -1,0 +1,4 @@
+# Word-of-the-day data and logic. Never reformat these: the daily word, puzzle
+# number and streaks depend on them. See CLAUDE.md and src/lib/words.test.ts.
+src/lib/words.ts
+src/constants/

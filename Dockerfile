@@ -1,7 +1,7 @@
-FROM node
+FROM node:24
 
-COPY . . 
-RUN npm install
+COPY . .
+RUN npm ci
 
 EXPOSE 3000
-CMD npm run start
+CMD npm run start -- --host

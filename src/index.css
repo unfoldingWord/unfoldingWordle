@@ -1,6 +1,54 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
+
+/*
+  Pin the colors this game uses to Tailwind v3's exact hex values (from
+  tailwindcss@3.4.19). This keeps tiles, keys and buttons the same color as
+  before the upgrade, and keeps them working in browsers without oklch()
+  support (v4's default palette is oklch-only). gray-200 is the default border.
+*/
+@theme {
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-green-200: #bbf7d0;
+  --color-green-500: #22c55e;
+  --color-green-600: #16a34a;
+  --color-green-700: #15803d;
+  --color-yellow-500: #eab308;
+  --color-yellow-600: #ca8a04;
+  --color-yellow-700: #a16207;
+  --color-rose-200: #fecdd3;
+  --color-gray-200: #e5e7eb;
+  --color-gray-500: #6b7280;
+  --color-gray-900: #111827;
+  --color-indigo-100: #e0e7ff;
+  --color-indigo-200: #c7d2fe;
+  --color-indigo-500: #6366f1;
+  --color-indigo-600: #4f46e5;
+  --color-indigo-700: #4338ca;
+  --color-blue-100: #dbeafe;
+  --color-blue-600: #2563eb;
+}
+
+/*
+  Tailwind v3 -> v4 compatibility (from the official upgrade guide) so the game
+  keeps its original look: v4 changed the default border color to currentColor
+  and removed the pointer cursor from buttons.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
 
 .cell-animation {
   animation: revealCharCell linear;
