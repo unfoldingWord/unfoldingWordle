@@ -1,0 +1,5055 @@
+{
+  "empty": {
+    "pos": "adjective",
+    "definition": "Having nothing in it. Here it describes the earth at the very beginning, before anything lived on it."
+  },
+  "there": {
+    "pos": "pronoun",
+    "definition": "Used to say that something exists or happens, as in “Let there be light.”"
+  },
+  "light": {
+    "pos": "noun",
+    "definition": "Brightness that makes it possible to see, like the light from the sun or a fire."
+  },
+  "night": {
+    "pos": "noun",
+    "definition": "The time of darkness between evening and morning. Here God gives the darkness the name “Night.”"
+  },
+  "under": {
+    "pos": "preposition",
+    "definition": "Below or beneath something."
+  },
+  "above": {
+    "pos": "preposition",
+    "definition": "Higher than; over."
+  },
+  "place": {
+    "pos": "noun",
+    "definition": "A particular area or location."
+  },
+  "yield": {
+    "pos": "verb",
+    "definition": "To produce or give, as plants produce seeds."
+  },
+  "seeds": {
+    "pos": "plural noun",
+    "definition": "Small parts of a plant that grow into new plants."
+  },
+  "trees": {
+    "pos": "plural noun",
+    "definition": "Tall plants with a woody trunk, branches and leaves."
+  },
+  "their": {
+    "pos": "determiner",
+    "definition": "Belonging to them."
+  },
+  "kinds": {
+    "pos": "plural noun",
+    "definition": "Groups of living things that are alike; types or sorts."
+  },
+  "third": {
+    "pos": "adjective",
+    "definition": "Coming next after the second; number three in order."
+  },
+  "signs": {
+    "pos": "plural noun",
+    "definition": "Things that point to or show something else. Here the lights in the sky serve as markers for times and seasons."
+  },
+  "years": {
+    "pos": "plural noun",
+    "definition": "Periods of time about 365 days long, each made up of twelve months."
+  },
+  "shine": {
+    "pos": "verb",
+    "definition": "To give out light."
+  },
+  "great": {
+    "pos": "adjective",
+    "definition": "Very large in size or importance. Here the “two great lights” are the sun and the moon."
+  },
+  "stars": {
+    "pos": "plural noun",
+    "definition": "Distant points of light seen in the night sky."
+  },
+  "swarm": {
+    "pos": "verb",
+    "definition": "To be filled with great numbers of living things moving about."
+  },
+  "birds": {
+    "pos": "plural noun",
+    "definition": "Animals with feathers and wings; most of them can fly."
+  },
+  "every": {
+    "pos": "determiner",
+    "definition": "Each one of a group, without leaving any out."
+  },
+  "moves": {
+    "pos": "verb",
+    "definition": "Goes from one place to another; is in motion."
+  },
+  "which": {
+    "pos": "pronoun",
+    "definition": "Used to point out one thing among others, or to add information about something just mentioned."
+  },
+  "fifth": {
+    "pos": "adjective",
+    "definition": "Coming next after the fourth; number five in order."
+  },
+  "crawl": {
+    "pos": "verb",
+    "definition": "To move slowly along the ground with the body close to it."
+  },
+  "given": {
+    "pos": "verb (past participle)",
+    "definition": "Handed over to someone to have or use."
+  },
+  "plant": {
+    "pos": "noun",
+    "definition": "A living thing that grows in the ground, such as grass, a bush or a grain."
+  },
+  "whole": {
+    "pos": "adjective",
+    "definition": "All of something; entire."
+  },
+  "bears": {
+    "pos": "verb",
+    "definition": "Produces, as a tree produces fruit."
+  },
+  "yours": {
+    "pos": "pronoun",
+    "definition": "Belonging to you."
+  },
+  "green": {
+    "pos": "adjective",
+    "definition": "Having the color of growing grass and leaves."
+  },
+  "sixth": {
+    "pos": "adjective",
+    "definition": "Coming next after the fifth; number six in order."
+  },
+  "hosts": {
+    "pos": "plural noun",
+    "definition": "Very large groups, such as armies. Here it means everything God made to fill the heavens and the earth."
+  },
+  "these": {
+    "pos": "pronoun",
+    "definition": "Used to point to particular things or people, often ones about to be named."
+  },
+  "shrub": {
+    "pos": "noun",
+    "definition": "A bush; a woody plant smaller than a tree, with several stems."
+  },
+  "being": {
+    "pos": "noun",
+    "definition": "A living creature; something that lives."
+  },
+  "sight": {
+    "pos": "noun",
+    "definition": "The ability to see, or what is seen. Here “pleasant to the sight” means beautiful to look at."
+  },
+  "river": {
+    "pos": "noun",
+    "definition": "A large stream of water that flows across the land."
+  },
+  "water": {
+    "pos": "verb",
+    "definition": "To give water to plants or animals."
+  },
+  "first": {
+    "pos": "noun",
+    "definition": "The one that comes before all the others. Here it means the first of the four rivers that flowed out of Eden."
+  },
+  "winds": {
+    "pos": "verb",
+    "definition": "Follows a curving, twisting path."
+  },
+  "where": {
+    "pos": "adverb",
+    "definition": "In or at which place. Used to add information about a place just mentioned."
+  },
+  "alone": {
+    "pos": "adjective",
+    "definition": "Without anyone else; by oneself."
+  },
+  "would": {
+    "pos": "verb",
+    "definition": "Used to speak about what was going to happen, from a point of view in the past."
+  },
+  "names": {
+    "pos": "plural noun",
+    "definition": "Words used to call or identify people, animals or things."
+  },
+  "found": {
+    "pos": "verb (past participle)",
+    "definition": "Discovered or come upon, especially after looking."
+  },
+  "sleep": {
+    "pos": "noun",
+    "definition": "The natural rest of the body and mind, with the eyes closed."
+  },
+  "while": {
+    "pos": "conjunction",
+    "definition": "During the time that."
+  },
+  "flesh": {
+    "pos": "noun",
+    "definition": "The soft parts of a body, such as muscle and skin, that cover the bones."
+  },
+  "taken": {
+    "pos": "verb (past participle)",
+    "definition": "Removed or carried away from somewhere."
+  },
+  "woman": {
+    "pos": "noun",
+    "definition": "An adult female person."
+  },
+  "bones": {
+    "pos": "plural noun",
+    "definition": "The hard parts inside a body that form its frame."
+  },
+  "cling": {
+    "pos": "verb",
+    "definition": "To hold on tightly. Here it means a husband stays closely and faithfully joined to his wife."
+  },
+  "naked": {
+    "pos": "adjective",
+    "definition": "Wearing no clothes.",
+    "check": true
+  },
+  "touch": {
+    "pos": "verb",
+    "definition": "To put a hand or other part of the body against something."
+  },
+  "knows": {
+    "pos": "verb",
+    "definition": "Is aware of something; understands that it is true."
+  },
+  "sewed": {
+    "pos": "verb (past tense)",
+    "definition": "Joined things together with stitches, as with a needle and thread."
+  },
+  "heard": {
+    "pos": "verb (past tense)",
+    "definition": "Noticed a sound with the ears."
+  },
+  "sound": {
+    "pos": "noun",
+    "definition": "Something that can be heard; a noise."
+  },
+  "among": {
+    "pos": "preposition",
+    "definition": "In the middle of; surrounded by."
+  },
+  "belly": {
+    "pos": "noun",
+    "definition": "The front of the body below the chest; the stomach. Here the serpent is told it will crawl along the ground."
+  },
+  "since": {
+    "pos": "conjunction",
+    "definition": "Because; for the reason that."
+  },
+  "voice": {
+    "pos": "noun",
+    "definition": "The sound a person makes when speaking. Here “listened to the voice” means did what someone said."
+  },
+  "sweat": {
+    "pos": "noun",
+    "definition": "Salty water that comes out through the skin when someone is hot or working hard. Here “the sweat of your brow” means hard work."
+  },
+  "until": {
+    "pos": "conjunction",
+    "definition": "Up to the time that."
+  },
+  "skins": {
+    "pos": "plural noun",
+    "definition": "The outer coverings of animals’ bodies, which can be made into clothing."
+  },
+  "reach": {
+    "pos": "verb",
+    "definition": "To stretch out the arm or hand to touch or take something."
+  },
+  "hands": {
+    "pos": "plural noun",
+    "definition": "The parts of the body at the ends of the arms, used for holding and doing things."
+  },
+  "after": {
+    "pos": "conjunction",
+    "definition": "Later than the time that; once something had happened."
+  },
+  "drove": {
+    "pos": "verb (past tense)",
+    "definition": "Forced to leave; sent away by force."
+  },
+  "anger": {
+    "pos": "noun",
+    "definition": "A strong feeling of being upset or displeased with someone."
+  },
+  "spoke": {
+    "pos": "verb (past tense)",
+    "definition": "Said words; talked."
+  },
+  "field": {
+    "pos": "noun",
+    "definition": "An open area of land, often used for crops or for animals to feed on."
+  },
+  "blood": {
+    "pos": "noun",
+    "definition": "The red liquid that flows through the body. Here Abel’s blood stands for his life, which Cain took.",
+    "check": true
+  },
+  "mouth": {
+    "pos": "noun",
+    "definition": "The opening in the face used for eating and speaking. Here the ground is pictured as opening its mouth to take in Abel’s blood."
+  },
+  "today": {
+    "pos": "adverb",
+    "definition": "On this present day."
+  },
+  "finds": {
+    "pos": "verb",
+    "definition": "Comes upon or discovers someone or something."
+  },
+  "kills": {
+    "pos": "verb",
+    "definition": "Causes a person or animal to die.",
+    "check": true
+  },
+  "seven": {
+    "pos": "number",
+    "definition": "The number 7, one more than six."
+  },
+  "times": {
+    "pos": "plural noun",
+    "definition": "Used after a number to show how often something happens or how much greater it is. Here “seven times over” means seven times as much."
+  },
+  "lived": {
+    "pos": "verb (past tense)",
+    "definition": "Made a home in a place; stayed there."
+  },
+  "wives": {
+    "pos": "plural noun",
+    "definition": "Married women; more than one wife."
+  },
+  "those": {
+    "pos": "pronoun",
+    "definition": "Used to point to particular people or things, often ones described next."
+  },
+  "tents": {
+    "pos": "plural noun",
+    "definition": "Shelters made of cloth or animal skins stretched over poles, which can be taken down and moved."
+  },
+  "harps": {
+    "pos": "plural noun",
+    "definition": "Musical instruments with strings stretched on a frame, played by plucking with the fingers."
+  },
+  "tools": {
+    "pos": "plural noun",
+    "definition": "Objects held in the hand and used for work, such as hammers, knives or plows."
+  },
+  "words": {
+    "pos": "plural noun",
+    "definition": "Things that someone says; speech."
+  },
+  "wound": {
+    "pos": "noun",
+    "definition": "An injury to the body, such as a cut or bruise.",
+    "check": true
+  },
+  "young": {
+    "pos": "adjective",
+    "definition": "In an early stage of life; not old."
+  },
+  "again": {
+    "pos": "adverb",
+    "definition": "One more time; once more."
+  },
+  "began": {
+    "pos": "verb (past tense)",
+    "definition": "Started to do something."
+  },
+  "other": {
+    "pos": "adjective",
+    "definition": "More besides the ones already named; additional."
+  },
+  "chose": {
+    "pos": "verb (past tense)",
+    "definition": "Picked out from among several choices."
+  },
+  "sorry": {
+    "pos": "adjective",
+    "definition": "Feeling sadness or regret about something that has happened."
+  },
+  "heart": {
+    "pos": "noun",
+    "definition": "The inner self, where a person thinks and feels."
+  },
+  "three": {
+    "pos": "number",
+    "definition": "The number 3, one more than two."
+  },
+  "rooms": {
+    "pos": "plural noun",
+    "definition": "Separate spaces inside a building or structure, divided by walls."
+  },
+  "cover": {
+    "pos": "verb",
+    "definition": "To spread something over the surface of something else."
+  },
+  "pitch": {
+    "pos": "noun",
+    "definition": "A thick, sticky, black substance like tar, used to keep water out."
+  },
+  "width": {
+    "pos": "noun",
+    "definition": "How wide something is; the distance from one side to the other."
+  },
+  "walls": {
+    "pos": "plural noun",
+    "definition": "Upright sides that enclose or divide a building or space."
+  },
+  "cubit": {
+    "pos": "noun",
+    "definition": "An old unit of length, about 18 inches (46 centimeters), measured from the elbow to the tip of the middle finger."
+  },
+  "lower": {
+    "pos": "adjective",
+    "definition": "Nearer the bottom; below another. Here it means the bottom deck of the ark."
+  },
+  "bring": {
+    "pos": "verb",
+    "definition": "To take or lead someone or something along to a place."
+  },
+  "alive": {
+    "pos": "adjective",
+    "definition": "Living; not dead."
+  },
+  "eaten": {
+    "pos": "verb (past participle)",
+    "definition": "Taken in as food."
+  },
+  "store": {
+    "pos": "verb",
+    "definition": "To keep something and save it for later use."
+  },
+  "pairs": {
+    "pos": "plural noun",
+    "definition": "Sets of two that belong together, such as a male and a female."
+  },
+  "clean": {
+    "pos": "adjective",
+    "definition": "Acceptable to God, especially for eating or for offering as a sacrifice. Here it describes certain kinds of animals."
+  },
+  "cause": {
+    "pos": "verb",
+    "definition": "To make something happen."
+  },
+  "forty": {
+    "pos": "number",
+    "definition": "The number 40, four times ten."
+  },
+  "thing": {
+    "pos": "noun",
+    "definition": "An object or creature. Here “every living thing” means every creature that is alive."
+  },
+  "burst": {
+    "pos": "verb (past tense)",
+    "definition": "Broke open suddenly and with force."
+  },
+  "moved": {
+    "pos": "verb (past tense)",
+    "definition": "Went from place to place; was in motion."
+  },
+  "wiped": {
+    "pos": "verb (past tense)",
+    "definition": "Removed completely, as when cleaning a surface. Here it means God destroyed the living things on the land in the flood."
+  },
+  "tenth": {
+    "pos": "adjective",
+    "definition": "Coming next after the ninth; number ten in order."
+  },
+  "could": {
+    "pos": "verb",
+    "definition": "Was able to; used to say that something was possible in the past."
+  },
+  "raven": {
+    "pos": "noun",
+    "definition": "A large black bird, like a crow."
+  },
+  "dried": {
+    "pos": "verb (past tense)",
+    "definition": "Became dry; lost its water. Here “dried up” means the floodwater went away."
+  },
+  "built": {
+    "pos": "verb (past tense)",
+    "definition": "Made something by putting materials together."
+  },
+  "burnt": {
+    "pos": "adjective",
+    "definition": "Burned by fire. Here a “burnt offering” is an animal sacrifice burned completely on an altar."
+  },
+  "aroma": {
+    "pos": "noun",
+    "definition": "A smell, usually a pleasant one."
+  },
+  "never": {
+    "pos": "adverb",
+    "definition": "Not ever; at no time."
+  },
+  "youth": {
+    "pos": "noun",
+    "definition": "The time of life when a person is young."
+  },
+  "cease": {
+    "pos": "verb",
+    "definition": "To stop; to come to an end."
+  },
+  "dread": {
+    "pos": "noun",
+    "definition": "Great fear, especially of something that might happen."
+  },
+  "lives": {
+    "pos": "verb",
+    "definition": "Is alive; has life."
+  },
+  "drank": {
+    "pos": "verb (past tense)",
+    "definition": "Swallowed a liquid."
+  },
+  "faces": {
+    "pos": "plural noun",
+    "definition": "The front parts of the head, where the eyes, nose and mouth are."
+  },
+  "slave": {
+    "pos": "noun",
+    "definition": "A person who is owned by someone else and forced to work without pay. Here “a slave of slaves” means the lowest of slaves."
+  },
+  "lands": {
+    "pos": "plural noun",
+    "definition": "Regions or countries where peoples live."
+  },
+  "clans": {
+    "pos": "plural noun",
+    "definition": "Large family groups that come from the same ancestor."
+  },
+  "plain": {
+    "pos": "noun",
+    "definition": "A large area of flat land."
+  },
+  "build": {
+    "pos": "verb",
+    "definition": "To make something, such as a house or a city, by putting materials together."
+  },
+  "begun": {
+    "pos": "verb (past participle)",
+    "definition": "Started to do something."
+  },
+  "later": {
+    "pos": "adverb",
+    "definition": "At a time after this; afterward."
+  },
+  "birth": {
+    "pos": "noun",
+    "definition": "The act or time of being born. Here “the land of his birth” means the land where he was born."
+  },
+  "child": {
+    "pos": "noun",
+    "definition": "A son or daughter; a young person."
+  },
+  "about": {
+    "pos": "adverb",
+    "definition": "Close to doing something. Used in “about to” to mean ready to do something very soon."
+  },
+  "enter": {
+    "pos": "verb",
+    "definition": "To go into a place."
+  },
+  "north": {
+    "pos": "noun",
+    "definition": "The direction to your left when you face the rising sun."
+  },
+  "south": {
+    "pos": "noun",
+    "definition": "The direction to your right when you face the rising sun."
+  },
+  "count": {
+    "pos": "verb",
+    "definition": "To find out how many there are by numbering them one by one."
+  },
+  "kings": {
+    "pos": "plural noun",
+    "definition": "Men who rule over a country or people."
+  },
+  "women": {
+    "pos": "plural noun",
+    "definition": "Adult female people."
+  },
+  "strap": {
+    "pos": "noun",
+    "definition": "A narrow strip of leather or other material used to fasten something. Here it means the lace that ties on a sandal."
+  },
+  "share": {
+    "pos": "noun",
+    "definition": "The part of something that belongs to a person. Here it means each man’s portion of the goods taken in battle."
+  },
+  "comes": {
+    "pos": "verb",
+    "definition": "Moves toward or arrives from a place. Here “a son who comes from your bowels” means a son born from your own body."
+  },
+  "serve": {
+    "pos": "verb",
+    "definition": "To work for someone. Here it means to work as slaves for another people."
+  },
+  "torch": {
+    "pos": "noun",
+    "definition": "A stick with fire at one end, carried to give light."
+  },
+  "going": {
+    "pos": "verb (-ing form)",
+    "definition": "Moving or traveling toward a place."
+  },
+  "lahai": {
+    "pos": "name",
+    "definition": "Part of Beer Lahai Roi, the name of a well in the wilderness where God saw and helped Hagar. The name means “well of the Living One who sees me.”",
+    "note": "“Lahai” is part of the name Beer Lahai Roi.",
+    "check": true
+  },
+  "eight": {
+    "pos": "number",
+    "definition": "The number 8, one more than seven."
+  },
+  "money": {
+    "pos": "noun",
+    "definition": "Something of value, such as silver, used to pay for things."
+  },
+  "might": {
+    "pos": "verb",
+    "definition": "Used to express a wish or hope that something would happen."
+  },
+  "males": {
+    "pos": "plural noun",
+    "definition": "People or animals that are male. Here it means all the men and boys."
+  },
+  "bowed": {
+    "pos": "verb (past tense)",
+    "definition": "Bent the body forward and down to show respect."
+  },
+  "lords": {
+    "pos": "plural noun",
+    "definition": "Masters or people with authority. Here Abraham uses it as a polite way to address his visitors."
+  },
+  "hurry": {
+    "pos": "verb",
+    "definition": "To move or act quickly."
+  },
+  "knead": {
+    "pos": "verb",
+    "definition": "To press and fold dough with the hands to prepare it for baking."
+  },
+  "seahs": {
+    "pos": "plural noun",
+    "definition": "Old units for measuring dry goods such as flour. One seah was about 7 liters (about 7 quarts).",
+    "check": true
+  },
+  "flour": {
+    "pos": "noun",
+    "definition": "Grain ground into a fine powder, used to make bread."
+  },
+  "curds": {
+    "pos": "plural noun",
+    "definition": "Thick lumps that form when milk turns sour, eaten somewhat like yogurt or soft cheese."
+  },
+  "stood": {
+    "pos": "verb (past tense)",
+    "definition": "Was on one’s feet; stayed standing in one place."
+  },
+  "laugh": {
+    "pos": "verb",
+    "definition": "To make sounds that show something is funny or hard to believe. Here Sarah laughed because she thought she was too old to have a child."
+  },
+  "doing": {
+    "pos": "verb (-ing form)",
+    "definition": "Carrying out an action."
+  },
+  "still": {
+    "pos": "adverb",
+    "definition": "Even now; continuing as before."
+  },
+  "spare": {
+    "pos": "verb",
+    "definition": "To hold back from destroying or harming; to show mercy to."
+  },
+  "speak": {
+    "pos": "verb",
+    "definition": "To say words; to talk."
+  },
+  "ashes": {
+    "pos": "plural noun",
+    "definition": "The gray powder left after something burns. Here “dust and ashes” is a humble way of saying he is weak and unworthy."
+  },
+  "angry": {
+    "pos": "adjective",
+    "definition": "Feeling strong displeasure toward someone."
+  },
+  "aside": {
+    "pos": "adverb",
+    "definition": "To one side; off the main path. Here “turn aside” means leave the road to visit."
+  },
+  "spend": {
+    "pos": "verb",
+    "definition": "To pass time somewhere. Here “spend the night” means stay overnight."
+  },
+  "early": {
+    "pos": "adverb",
+    "definition": "Near the beginning of the day; soon after sunrise."
+  },
+  "urged": {
+    "pos": "verb (past tense)",
+    "definition": "Tried hard to persuade someone to do something."
+  },
+  "baked": {
+    "pos": "verb (past tense)",
+    "definition": "Cooked food, such as bread, with dry heat."
+  },
+  "edges": {
+    "pos": "plural noun",
+    "definition": "The outer parts or borders of something. Here it means men came from every part of the city."
+  },
+  "treat": {
+    "pos": "verb",
+    "definition": "To act toward someone in a certain way."
+  },
+  "worse": {
+    "pos": "adverb",
+    "definition": "In a more harmful or unkind way."
+  },
+  "break": {
+    "pos": "verb",
+    "definition": "To force something apart or into pieces. Here “break down the door” means smash it in."
+  },
+  "small": {
+    "pos": "adjective",
+    "definition": "Little in size or importance. Here “from the small and to the great” means everyone, from the least to the greatest."
+  },
+  "weary": {
+    "pos": "adjective",
+    "definition": "Very tired."
+  },
+  "swept": {
+    "pos": "verb (past participle)",
+    "definition": "Carried away suddenly and completely. Here it means destroyed."
+  },
+  "shown": {
+    "pos": "verb (past participle)",
+    "definition": "Given or made clear to someone; displayed."
+  },
+  "smoke": {
+    "pos": "noun",
+    "definition": "The gray or black cloud that rises from something burning."
+  },
+  "drink": {
+    "pos": "verb",
+    "definition": "To take a liquid into the mouth and swallow it."
+  },
+  "allow": {
+    "pos": "verb",
+    "definition": "To let something happen; to permit."
+  },
+  "deeds": {
+    "pos": "plural noun",
+    "definition": "Things that someone does; actions."
+  },
+  "truly": {
+    "pos": "adverb",
+    "definition": "Really; in fact."
+  },
+  "herds": {
+    "pos": "plural noun",
+    "definition": "Large groups of animals, such as cattle, that live and feed together."
+  },
+  "hears": {
+    "pos": "verb",
+    "definition": "Notices a sound with the ears, or learns about something by being told."
+  },
+  "nurse": {
+    "pos": "verb",
+    "definition": "To feed a baby with the mother’s own milk."
+  },
+  "drive": {
+    "pos": "verb",
+    "definition": "To force someone to leave; to send away."
+  },
+  "threw": {
+    "pos": "verb (past tense)",
+    "definition": "Tossed or put down quickly. Here Hagar left her child under a bush when their water ran out.",
+    "check": true
+  },
+  "shoot": {
+    "pos": "verb",
+    "definition": "To send an arrow from a bow. Here “as far away as they shoot a bow” means about as far as an arrow can fly."
+  },
+  "death": {
+    "pos": "noun",
+    "definition": "The end of life."
+  },
+  "apart": {
+    "pos": "adverb",
+    "definition": "Separately; away from others. Here “set apart” means placed by themselves."
+  },
+  "lambs": {
+    "pos": "plural noun",
+    "definition": "Young sheep. Here “ewe lambs” means young female sheep."
+  },
+  "swore": {
+    "pos": "verb (past tense)",
+    "definition": "Made a solemn promise, often calling on God as a witness."
+  },
+  "knife": {
+    "pos": "noun",
+    "definition": "A tool with a sharp blade, used for cutting."
+  },
+  "horns": {
+    "pos": "plural noun",
+    "definition": "Hard, pointed growths on the heads of some animals, such as rams and goats."
+  },
+  "yireh": {
+    "pos": "name",
+    "definition": "Part of Yahweh-Yireh, the name Abraham gave to the place where God provided a ram in place of Isaac. It means “Yahweh will see” or “Yahweh will provide.”",
+    "note": "“Yireh” is part of the name Yahweh-Yireh.",
+    "check": true
+  },
+  "shore": {
+    "pos": "noun",
+    "definition": "The land along the edge of a sea or lake."
+  },
+  "gates": {
+    "pos": "plural noun",
+    "definition": "Large doors or openings in a city wall. Here “possess the gates of their enemies” means to conquer their enemies’ cities."
+  },
+  "price": {
+    "pos": "noun",
+    "definition": "The amount of money asked or paid for something. Here “full price” means its whole value."
+  },
+  "worth": {
+    "pos": "adjective",
+    "definition": "Having a value equal to a certain amount."
+  },
+  "thigh": {
+    "pos": "noun",
+    "definition": "The upper part of the leg, between the hip and the knee. Here putting a hand under someone’s thigh was a solemn way to make a promise.",
+    "check": true
+  },
+  "clear": {
+    "pos": "adjective",
+    "definition": "Free from blame or duty. Here it means the servant would be released from his promise."
+  },
+  "kneel": {
+    "pos": "verb",
+    "definition": "To go down onto the knees. Here the servant had his camels kneel down to rest."
+  },
+  "whose": {
+    "pos": "determiner",
+    "definition": "Belonging to which person. Used to ask who someone or something belongs to."
+  },
+  "lodge": {
+    "pos": "verb",
+    "definition": "To stay somewhere for the night."
+  },
+  "straw": {
+    "pos": "noun",
+    "definition": "Dry stems of grain plants left after harvest, used as animal feed or bedding."
+  },
+  "asked": {
+    "pos": "verb (past tense)",
+    "definition": "Spoke to someone to get an answer or information."
+  },
+  "least": {
+    "pos": "adverb",
+    "definition": "Used in “at least” to mean not fewer than."
+  },
+  "maids": {
+    "pos": "plural noun",
+    "definition": "Young women servants."
+  },
+  "loved": {
+    "pos": "verb (past tense)",
+    "definition": "Cared for someone deeply."
+  },
+  "added": {
+    "pos": "verb (past tense)",
+    "definition": "Did something more or again. Here it means Abraham went on to take another wife."
+  },
+  "gifts": {
+    "pos": "plural noun",
+    "definition": "Things given to someone freely, without payment."
+  },
+  "kedem": {
+    "pos": "name",
+    "definition": "A name meaning “the East,” used for the lands east of Canaan, where Abraham sent the sons of his concubines.",
+    "check": true
+  },
+  "camps": {
+    "pos": "plural noun",
+    "definition": "Places where people stay for a time, often living in tents."
+  },
+  "older": {
+    "pos": "adjective",
+    "definition": "Having lived more years; born earlier."
+  },
+  "twins": {
+    "pos": "plural noun",
+    "definition": "Two children born to the same mother at the same time."
+  },
+  "quiet": {
+    "pos": "adjective",
+    "definition": "Calm and peaceful; settled. Here it describes Jacob, who stayed near the tents, unlike Esau the hunter."
+  },
+  "liked": {
+    "pos": "verb (past tense)",
+    "definition": "Enjoyed; found pleasing."
+  },
+  "stuff": {
+    "pos": "noun",
+    "definition": "Material or food not named exactly. Here it means the red stew Jacob was cooking."
+  },
+  "sowed": {
+    "pos": "verb (past tense)",
+    "definition": "Planted seeds in the ground."
+  },
+  "wells": {
+    "pos": "plural noun",
+    "definition": "Deep holes dug in the ground to reach water."
+  },
+  "space": {
+    "pos": "noun",
+    "definition": "Room to live and move freely. Here Isaac says God has given them room in the land."
+  },
+  "grief": {
+    "pos": "noun",
+    "definition": "Deep sorrow or trouble. Here “a grief of mind” means Esau’s wives made Isaac and Rebekah very unhappy."
+  },
+  "tasty": {
+    "pos": "adjective",
+    "definition": "Having a good flavor; pleasant to eat."
+  },
+  "goats": {
+    "pos": "plural noun",
+    "definition": "Animals related to sheep, with horns and rough hair, kept for milk and meat. Here “kids of the goats” means young goats."
+  },
+  "loves": {
+    "pos": "verb",
+    "definition": "Likes very much; enjoys."
+  },
+  "hairy": {
+    "pos": "adjective",
+    "definition": "Covered with a lot of hair."
+  },
+  "quick": {
+    "pos": "adjective",
+    "definition": "Fast; taking only a short time."
+  },
+  "close": {
+    "pos": "adverb",
+    "definition": "Near; a short distance away."
+  },
+  "smell": {
+    "pos": "noun",
+    "definition": "What the nose senses; an odor or scent."
+  },
+  "cried": {
+    "pos": "verb (past tense)",
+    "definition": "Called out loudly, often in pain or sorrow."
+  },
+  "hated": {
+    "pos": "verb (past tense)",
+    "definition": "Felt very strong dislike and anger toward someone."
+  },
+  "turns": {
+    "pos": "verb",
+    "definition": "Changes direction. Here “turns away” means calms down and passes."
+  },
+  "takes": {
+    "pos": "verb",
+    "definition": "Gets hold of or receives. Here “takes a wife” means marries."
+  },
+  "lying": {
+    "pos": "verb (-ing form)",
+    "definition": "Resting in a flat position, as on the ground."
+  },
+  "vowed": {
+    "pos": "verb (past tense)",
+    "definition": "Made a serious promise, often to God."
+  },
+  "gives": {
+    "pos": "verb",
+    "definition": "Hands something to someone to keep or use."
+  },
+  "large": {
+    "pos": "adjective",
+    "definition": "Big in size."
+  },
+  "wages": {
+    "pos": "plural noun",
+    "definition": "Payment given to someone for work."
+  },
+  "knees": {
+    "pos": "plural noun",
+    "definition": "The joints in the middle of the legs, where they bend. Here “bear children on my knees” means Bilhah’s children would be counted as Rachel’s own.",
+    "check": true
+  },
+  "hired": {
+    "pos": "verb (past participle)",
+    "definition": "Paid for someone’s work or service; got the use of something by paying for it.",
+    "check": true
+  },
+  "front": {
+    "pos": "noun",
+    "definition": "The side that faces forward. Here “in front of you” means before your eyes, where you can see."
+  },
+  "white": {
+    "pos": "noun",
+    "definition": "The color of milk or snow. Here it means white patches on an animal’s coat."
+  },
+  "plane": {
+    "pos": "noun",
+    "definition": "A kind of large tree with broad leaves and bark that peels off in patches."
+  },
+  "owned": {
+    "pos": "verb (past tense)",
+    "definition": "Had as one’s own property; possessed."
+  },
+  "arose": {
+    "pos": "verb (past tense)",
+    "definition": "Got up, especially in order to begin doing something."
+  },
+  "ahead": {
+    "pos": "adverb",
+    "definition": "In front; going before someone or something."
+  },
+  "along": {
+    "pos": "adverb",
+    "definition": "Used with “with” to mean together with or in addition to."
+  },
+  "shear": {
+    "pos": "verb",
+    "definition": "To cut the wool off a sheep."
+  },
+  "stole": {
+    "pos": "verb (past tense)",
+    "definition": "Took something that belonged to someone else without permission."
+  },
+  "trick": {
+    "pos": "verb",
+    "definition": "To fool or deceive someone."
+  },
+  "songs": {
+    "pos": "plural noun",
+    "definition": "Short pieces of music with words, sung by voices."
+  },
+  "power": {
+    "pos": "noun",
+    "definition": "The ability or strength to do something, or the right to control others."
+  },
+  "steal": {
+    "pos": "verb",
+    "definition": "To take something that belongs to someone else without permission."
+  },
+  "force": {
+    "pos": "noun",
+    "definition": "Strength or violence used to make people do something or to take something from them."
+  },
+  "stand": {
+    "pos": "verb",
+    "definition": "To get up on one’s feet, or to stay upright on them. Here “stand up before you” means get up to show respect."
+  },
+  "hotly": {
+    "pos": "adverb",
+    "definition": "In an eager, angry, or intense way."
+  },
+  "goods": {
+    "pos": "plural noun",
+    "definition": "Things that people own, such as tools, furniture, or other property."
+  },
+  "frost": {
+    "pos": "noun",
+    "definition": "Freezing cold, or the thin white ice that forms on things on cold nights."
+  },
+  "fears": {
+    "pos": "verb",
+    "definition": "Is afraid of someone, or shows them deep respect and awe. Here it describes God as the one Isaac worshiped with deep respect."
+  },
+  "borne": {
+    "pos": "verb (past participle)",
+    "definition": "Given birth to."
+  },
+  "jegar": {
+    "pos": "name",
+    "definition": "Part of Jegar Saha Dutha, the name Laban gave to the pile of stones that marked his agreement with Jacob. It means “heap of witness” in Aramaic.",
+    "note": "“Jegar” is part of the name Jegar Saha Dutha.",
+    "check": true
+  },
+  "dutha": {
+    "pos": "name",
+    "definition": "Part of Jegar Saha Dutha, the name Laban gave to the pile of stones that marked his agreement with Jacob. It means “heap of witness” in Aramaic.",
+    "note": "“Dutha” is part of the name Jegar Saha Dutha.",
+    "check": true
+  },
+  "spent": {
+    "pos": "verb (past tense)",
+    "definition": "Passed time in a certain place or way."
+  },
+  "upset": {
+    "pos": "adjective",
+    "definition": "Worried, troubled, or distressed."
+  },
+  "staff": {
+    "pos": "noun",
+    "definition": "A long, strong stick used for walking or for guiding animals."
+  },
+  "colts": {
+    "pos": "plural noun",
+    "definition": "Young animals, especially young male horses or donkeys. Here they are the young of camels."
+  },
+  "bulls": {
+    "pos": "plural noun",
+    "definition": "Adult male cattle."
+  },
+  "meets": {
+    "pos": "verb",
+    "definition": "Comes face to face with someone."
+  },
+  "group": {
+    "pos": "noun",
+    "definition": "A number of people or things that are together."
+  },
+  "joint": {
+    "pos": "noun",
+    "definition": "The place in the body where two bones meet, such as the hip or knee."
+  },
+  "dealt": {
+    "pos": "verb (past participle)",
+    "definition": "Treated or acted toward someone in a certain way. Here “dealt graciously” means God was kind and generous to Jacob."
+  },
+  "piece": {
+    "pos": "noun",
+    "definition": "A part or section of something. Here it means a plot of land."
+  },
+  "elohe": {
+    "pos": "name",
+    "definition": "Part of El Elohe Israel, the name Jacob gave to an altar he built near Shechem. The name means “God, the God of Israel” in Hebrew.",
+    "note": "“Elohe” is part of the name El Elohe Israel.",
+    "check": true
+  },
+  "drawn": {
+    "pos": "verb (past participle)",
+    "definition": "Attracted to someone; pulled toward them in feeling."
+  },
+  "trade": {
+    "pos": "verb",
+    "definition": "To buy and sell goods; to do business."
+  },
+  "bride": {
+    "pos": "noun",
+    "definition": "A woman who is about to be married or has just been married. A “bride price” was money or gifts a man gave to a woman’s family in order to marry her."
+  },
+  "agree": {
+    "pos": "verb",
+    "definition": "To say yes to something, or to have the same opinion as someone else."
+  },
+  "delay": {
+    "pos": "verb",
+    "definition": "To wait or put off doing something until later."
+  },
+  "stink": {
+    "pos": "verb",
+    "definition": "To smell very bad. Here it means to become hated or disgusting to other people."
+  },
+  "arise": {
+    "pos": "verb",
+    "definition": "To get up, especially in order to begin doing something."
+  },
+  "rings": {
+    "pos": "plural noun",
+    "definition": "Small circles of metal worn as jewelry. Here they are earrings."
+  },
+  "panic": {
+    "pos": "noun",
+    "definition": "Sudden, strong fear that keeps people from thinking or acting calmly."
+  },
+  "labor": {
+    "pos": "noun",
+    "definition": "The pain and hard work of giving birth to a child."
+  },
+  "dying": {
+    "pos": "verb (-ing form)",
+    "definition": "Coming to the end of life; about to die."
+  },
+  "named": {
+    "pos": "verb (past tense)",
+    "definition": "Gave a name to someone."
+  },
+  "grave": {
+    "pos": "noun",
+    "definition": "A place in the ground where a dead body is buried."
+  },
+  "heman": {
+    "pos": "name",
+    "definition": "A son of Lotan, among the Horite people who lived in the land of Seir. Heman is also the name of a musician who led singing in King David’s time.",
+    "check": true
+  },
+  "lists": {
+    "pos": "plural noun",
+    "definition": "Written records of names or things, one after another. Here they are family records of the Horite clans."
+  },
+  "zahab": {
+    "pos": "name",
+    "definition": "Part of Me Zahab, the grandparent of Mehetabel, who was the wife of Hadar, an early king of Edom. The name means “waters of gold” in Hebrew.",
+    "note": "“Zahab” is part of the name Me Zahab.",
+    "check": true
+  },
+  "heads": {
+    "pos": "plural noun",
+    "definition": "Leaders or chiefs of a group. Here they are the leaders of clans."
+  },
+  "tying": {
+    "pos": "verb (-ing form)",
+    "definition": "Fastening things together with string or rope. Here it means binding cut grain into bundles."
+  },
+  "reign": {
+    "pos": "verb",
+    "definition": "To rule as a king or queen."
+  },
+  "ready": {
+    "pos": "adjective",
+    "definition": "Prepared and willing to do something."
+  },
+  "throw": {
+    "pos": "verb",
+    "definition": "To send something through the air with force, or to cast it down into a place."
+  },
+  "myrrh": {
+    "pos": "noun",
+    "definition": "A sweet-smelling gum from a small tree, used to make perfume, incense, and medicine."
+  },
+  "carry": {
+    "pos": "verb",
+    "definition": "To take something from one place to another."
+  },
+  "loins": {
+    "pos": "plural noun",
+    "definition": "The part of the body around the hips and lower back.",
+    "check": true
+  },
+  "raise": {
+    "pos": "verb",
+    "definition": "To lift up, or to bring up and care for. Here “raise up a child” means to have a child who would carry on the dead brother’s family line."
+  },
+  "semen": {
+    "pos": "noun",
+    "definition": "The fluid from a man’s body that can make a woman pregnant.",
+    "check": true
+  },
+  "widow": {
+    "pos": "noun",
+    "definition": "A woman whose husband has died."
+  },
+  "grows": {
+    "pos": "verb",
+    "definition": "Becomes bigger or older. Here “grows up” means becomes an adult."
+  },
+  "grown": {
+    "pos": "verb (past participle)",
+    "definition": "Become bigger or older. Here “grown up” means become an adult."
+  },
+  "order": {
+    "pos": "noun",
+    "definition": "In the phrase “in order that” or “in order to,” used to show the purpose of an action."
+  },
+  "shame": {
+    "pos": "noun",
+    "definition": "A painful feeling of disgrace, or a loss of respect from others. Here “put to shame” means made to look foolish."
+  },
+  "cords": {
+    "pos": "plural noun",
+    "definition": "Thin ropes or strong strings."
+  },
+  "think": {
+    "pos": "verb",
+    "definition": "To use the mind to consider, plan, or be concerned about something."
+  },
+  "worry": {
+    "pos": "verb",
+    "definition": "To feel troubled or anxious about something."
+  },
+  "baker": {
+    "pos": "noun",
+    "definition": "A person whose work is making bread and cakes."
+  },
+  "chief": {
+    "pos": "noun",
+    "definition": "The leader or head of a group."
+  },
+  "reeds": {
+    "pos": "plural noun",
+    "definition": "Tall, thin grasses that grow in wet places, such as along a river."
+  },
+  "slept": {
+    "pos": "verb (past tense)",
+    "definition": "Rested in sleep, with the eyes closed and the body still."
+  },
+  "stalk": {
+    "pos": "noun",
+    "definition": "The main stem of a plant, which holds up its leaves, flowers, or grain."
+  },
+  "awoke": {
+    "pos": "verb (past tense)",
+    "definition": "Woke up; stopped sleeping."
+  },
+  "crops": {
+    "pos": "plural noun",
+    "definition": "Plants such as grain that are grown for food, or the amount of them gathered at harvest."
+  },
+  "ruled": {
+    "pos": "verb (past participle)",
+    "definition": "Governed or controlled. Here it means Pharaoh’s people would obey Joseph’s commands."
+  },
+  "linen": {
+    "pos": "noun",
+    "definition": "Cloth made from the flax plant. Fine linen was costly and worn by important people."
+  },
+  "chain": {
+    "pos": "noun",
+    "definition": "A row of metal rings joined together. Here it is a gold necklace."
+  },
+  "aware": {
+    "pos": "adjective",
+    "definition": "Knowing about something; having learned of it."
+  },
+  "spies": {
+    "pos": "plural noun",
+    "definition": "People who secretly watch an enemy or gather information about them."
+  },
+  "parts": {
+    "pos": "plural noun",
+    "definition": "Pieces or areas of something larger."
+  },
+  "truth": {
+    "pos": "noun",
+    "definition": "What is really so; honesty."
+  },
+  "sacks": {
+    "pos": "plural noun",
+    "definition": "Large bags made of rough cloth, used for carrying grain."
+  },
+  "badly": {
+    "pos": "adverb",
+    "definition": "In a harmful, unkind, or poor way."
+  },
+  "blame": {
+    "pos": "noun",
+    "definition": "Responsibility for something wrong. Here “bear the blame” means be held guilty."
+  },
+  "honey": {
+    "pos": "noun",
+    "definition": "A sweet, thick liquid made by bees."
+  },
+  "merry": {
+    "pos": "adjective",
+    "definition": "Happy and cheerful, often while celebrating."
+  },
+  "ruler": {
+    "pos": "noun",
+    "definition": "A person who governs or has authority over a land or people."
+  },
+  "carts": {
+    "pos": "plural noun",
+    "definition": "Wagons with two or four wheels, pulled by animals and used to carry people or goods."
+  },
+  "calls": {
+    "pos": "verb",
+    "definition": "Asks or orders someone to come."
+  },
+  "ended": {
+    "pos": "verb (past participle)",
+    "definition": "Finished; brought to a close."
+  },
+  "saved": {
+    "pos": "verb (past participle)",
+    "definition": "Rescued from danger or death; kept alive."
+  },
+  "cared": {
+    "pos": "verb (past participle)",
+    "definition": "Looked after; provided for and protected."
+  },
+  "slope": {
+    "pos": "noun",
+    "definition": "Ground that slants up or down, such as the side of a mountain."
+  },
+  "couch": {
+    "pos": "noun",
+    "definition": "A bed or a place for lying down."
+  },
+  "cruel": {
+    "pos": "adjective",
+    "definition": "Wanting to cause pain or suffering; without mercy."
+  },
+  "teeth": {
+    "pos": "plural noun",
+    "definition": "The hard white parts in the mouth used for biting and chewing."
+  },
+  "ships": {
+    "pos": "plural noun",
+    "definition": "Large boats that carry people or goods across the sea."
+  },
+  "snake": {
+    "pos": "noun",
+    "definition": "A long reptile with no legs. Some snakes have a poisonous bite."
+  },
+  "bites": {
+    "pos": "verb",
+    "definition": "Grabs or wounds with the teeth or fangs."
+  },
+  "heels": {
+    "pos": "plural noun",
+    "definition": "The back parts of the feet, or of an animal’s hooves."
+  },
+  "rider": {
+    "pos": "noun",
+    "definition": "A person who sits on and travels on a horse or other animal."
+  },
+  "falls": {
+    "pos": "verb",
+    "definition": "Drops down to the ground, often by accident."
+  },
+  "royal": {
+    "pos": "adjective",
+    "definition": "Belonging to or fit for a king. Here “royal delicacies” means fine foods good enough for a king."
+  },
+  "loose": {
+    "pos": "adjective",
+    "definition": "Free; not tied up or held in. Here “let loose” means set free to run."
+  },
+  "fawns": {
+    "pos": "plural noun",
+    "definition": "Young deer."
+  },
+  "bough": {
+    "pos": "noun",
+    "definition": "A large branch of a tree or vine."
+  },
+  "climb": {
+    "pos": "verb",
+    "definition": "To go up something, or to grow upward over something, as a vine does."
+  },
+  "hills": {
+    "pos": "plural noun",
+    "definition": "Areas of raised land that are lower than mountains."
+  },
+  "crown": {
+    "pos": "noun",
+    "definition": "The top of the head. It can also mean a ring of gold or jewels worn by a king or queen."
+  },
+  "floor": {
+    "pos": "noun",
+    "definition": "A flat surface for walking or working on. Here a “threshing floor” is a flat, hard area where grain was beaten to separate the seeds from the stalks."
+  },
+  "holds": {
+    "pos": "verb",
+    "definition": "Keeps or grips something. Here “holds on to anger” means keeps being angry."
+  },
+  "wants": {
+    "pos": "verb",
+    "definition": "Wishes or desires to have or do something."
+  },
+  "repay": {
+    "pos": "verb",
+    "definition": "To pay back, either by returning what is owed or by punishing a wrong."
+  },
+  "meant": {
+    "pos": "verb (past tense)",
+    "definition": "Intended; planned or had in mind to do something."
+  },
+  "gangs": {
+    "pos": "plural noun",
+    "definition": "Groups of workers. Here “labor gangs” are groups of Israelites forced to do hard work for Pharaoh."
+  },
+  "rigor": {
+    "pos": "noun",
+    "definition": "Harshness or strictness; hard, cruel treatment."
+  },
+  "stool": {
+    "pos": "noun",
+    "definition": "A seat without a back or arms. Here a “birth stool” is a low seat a woman used while giving birth."
+  },
+  "shall": {
+    "pos": "verb",
+    "definition": "Used before another verb to say what will happen or what must happen. In laws and commands it means something must be done."
+  },
+  "dwelt": {
+    "pos": "verb (past tense)",
+    "definition": "Lived in a place; made one’s home there."
+  },
+  "dwell": {
+    "pos": "verb",
+    "definition": "To live in a place, or to live with someone."
+  },
+  "flame": {
+    "pos": "noun",
+    "definition": "The bright, burning part of a fire."
+  },
+  "cries": {
+    "pos": "plural noun",
+    "definition": "Loud calls for help, or sounds of pain or sorrow."
+  },
+  "items": {
+    "pos": "plural noun",
+    "definition": "Single objects or things. Here they are objects made of silver and gold."
+  },
+  "bosom": {
+    "pos": "noun",
+    "definition": "The front of the chest, or the fold of clothing that covers it.",
+    "check": true
+  },
+  "heavy": {
+    "pos": "adjective",
+    "definition": "Having great weight. Here “heavy of mouth and heavy of tongue” means slow or unskilled at speaking."
+  },
+  "makes": {
+    "pos": "verb",
+    "definition": "Creates something, or causes it to be a certain way."
+  },
+  "blind": {
+    "pos": "noun",
+    "definition": "A person who is unable to see."
+  },
+  "teach": {
+    "pos": "verb",
+    "definition": "To show or tell someone how to do something or what to know."
+  },
+  "flint": {
+    "pos": "noun",
+    "definition": "A very hard stone that can be chipped to make a sharp edge. Here it is used as a knife."
+  },
+  "tasks": {
+    "pos": "plural noun",
+    "definition": "Pieces of work that someone must do."
+  },
+  "quota": {
+    "pos": "noun",
+    "definition": "A fixed amount that must be made or done. Here it is the number of bricks the Israelites had to make."
+  },
+  "brick": {
+    "pos": "noun",
+    "definition": "A block of clay or mud, dried in the sun or baked, and used for building."
+  },
+  "scent": {
+    "pos": "noun",
+    "definition": "A smell. Here “caused our scent to stink” means made Pharaoh and his servants hate them."
+  },
+  "midst": {
+    "pos": "noun",
+    "definition": "The middle of something, or the place among a group. Here “out from their midst” means from among the Egyptians."
+  },
+  "magic": {
+    "pos": "noun",
+    "definition": "Secret arts or spells used to try to make strange or powerful things happen."
+  },
+  "pools": {
+    "pos": "plural noun",
+    "definition": "Small bodies of still water, such as ponds."
+  },
+  "stank": {
+    "pos": "verb (past tense)",
+    "definition": "Smelled very bad."
+  },
+  "frogs": {
+    "pos": "plural noun",
+    "definition": "Small jumping animals with smooth skin and long back legs that live in and near water."
+  },
+  "ovens": {
+    "pos": "plural noun",
+    "definition": "Enclosed places heated by fire, used for baking bread."
+  },
+  "bowls": {
+    "pos": "plural noun",
+    "definition": "Round, open dishes for holding food or liquid. Here “bread making bowls” are bowls for mixing dough."
+  },
+  "piles": {
+    "pos": "plural noun",
+    "definition": "Heaps of things placed on top of one another. Here they are heaps of dead frogs."
+  },
+  "boils": {
+    "pos": "plural noun",
+    "definition": "Painful, swollen sores on the skin."
+  },
+  "broke": {
+    "pos": "verb (past tense)",
+    "definition": "Smashed or split something into pieces."
+  },
+  "palms": {
+    "pos": "plural noun",
+    "definition": "The flat, inner parts of the hands. Here “spread my palms” means hold out open hands in prayer."
+  },
+  "bloom": {
+    "pos": "noun",
+    "definition": "The time when a plant has open flowers. Here “in bloom” means the flax was flowering."
+  },
+  "spelt": {
+    "pos": "noun",
+    "definition": "A kind of wheat with a tough outer husk, grown for food."
+  },
+  "toyed": {
+    "pos": "verb (past tense)",
+    "definition": "Treated someone as powerless, as if playing with a toy. Here it means God dealt harshly with Egypt and made its power look foolish.",
+    "check": true
+  },
+  "roast": {
+    "pos": "noun",
+    "definition": "Meat cooked by dry heat. Here “roast of fire” means roasted directly over a fire."
+  },
+  "herbs": {
+    "pos": "plural noun",
+    "definition": "Small plants used for food, flavor, or medicine. Here “bitter herbs” are sharp-tasting plants eaten at the Passover meal."
+  },
+  "belts": {
+    "pos": "plural noun",
+    "definition": "Strips of leather or cloth worn around the waist. Wearing them fastened showed the people were ready to travel."
+  },
+  "waist": {
+    "pos": "noun",
+    "definition": "The middle part of the body, between the ribs and the hips."
+  },
+  "haste": {
+    "pos": "noun",
+    "definition": "Great speed or hurry."
+  },
+  "bunch": {
+    "pos": "noun",
+    "definition": "A number of things of the same kind held together. Here it is a bundle of hyssop, a small plant used for sprinkling."
+  },
+  "basin": {
+    "pos": "noun",
+    "definition": "A wide, open bowl for holding liquid."
+  },
+  "apply": {
+    "pos": "verb",
+    "definition": "To put or spread something onto a surface."
+  },
+  "dough": {
+    "pos": "noun",
+    "definition": "A thick mixture of flour and water that is baked to make bread."
+  },
+  "mixed": {
+    "pos": "adjective",
+    "definition": "Made up of different kinds. Here a “mixed multitude” is a crowd of people from different groups, not only Israelites."
+  },
+  "keeps": {
+    "pos": "verb",
+    "definition": "Celebrates a festival or obeys a custom as required."
+  },
+  "fives": {
+    "pos": "plural noun",
+    "definition": "Groups of five. Here “by fives” probably means in organized ranks, like an army ready for battle.",
+    "check": true
+  },
+  "cloud": {
+    "pos": "noun",
+    "definition": "A white or gray mass of tiny water drops floating in the sky. Here a “pillar of cloud” is a tall column of cloud that God used to lead his people."
+  },
+  "fight": {
+    "pos": "verb",
+    "definition": "To battle against an enemy."
+  },
+  "start": {
+    "pos": "verb",
+    "definition": "To begin doing something."
+  },
+  "split": {
+    "pos": "verb",
+    "definition": "To divide something into parts, often by cutting or breaking it."
+  },
+  "horse": {
+    "pos": "noun",
+    "definition": "A large, strong animal with hooves, used for riding and for pulling loads."
+  },
+  "shook": {
+    "pos": "verb (past tense)",
+    "definition": "Moved something with quick, sharp motions. Here “shook off” means God threw the Egyptians down into the sea."
+  },
+  "deeps": {
+    "pos": "plural noun",
+    "definition": "The deepest parts of the sea or of other waters."
+  },
+  "piled": {
+    "pos": "verb (past participle)",
+    "definition": "Heaped up. Here the waters were heaped up like a wall."
+  },
+  "sweet": {
+    "pos": "adjective",
+    "definition": "Pleasant to taste. Here it means the bitter water became fresh and good to drink."
+  },
+  "twice": {
+    "pos": "adverb",
+    "definition": "Two times; double the amount."
+  },
+  "daily": {
+    "pos": "adverb",
+    "definition": "Every day."
+  },
+  "quail": {
+    "pos": "noun",
+    "definition": "A small, plump bird that lives on the ground and is good to eat. The word can mean one bird or many."
+  },
+  "round": {
+    "pos": "adverb",
+    "definition": "All around; on every side. Here “round about” means surrounding the camp."
+  },
+  "extra": {
+    "pos": "noun",
+    "definition": "An amount left over; more than what is needed."
+  },
+  "worms": {
+    "pos": "plural noun",
+    "definition": "Small, soft creatures with no legs. Here they are maggots, the young of flies, that feed on spoiled food."
+  },
+  "omers": {
+    "pos": "plural noun",
+    "definition": "Units for measuring dry food such as grain, each about two quarts (two liters).",
+    "check": true
+  },
+  "taste": {
+    "pos": "noun",
+    "definition": "The flavor that food or drink has in the mouth."
+  },
+  "write": {
+    "pos": "verb",
+    "definition": "To put words down on something so they can be read."
+  },
+  "skies": {
+    "pos": "plural noun",
+    "definition": "The space above the earth where clouds, the sun, and the stars are seen. Here “under the skies” means everywhere on earth."
+  },
+  "wings": {
+    "pos": "plural noun",
+    "definition": "The parts of a bird’s body that it uses to fly. Here “on the wings of eagles” is a picture of God carrying his people safely."
+  },
+  "thick": {
+    "pos": "adjective",
+    "definition": "Dense or heavy, so that it is hard to see through."
+  },
+  "mount": {
+    "pos": "noun",
+    "definition": "A mountain. Mount Sinai is the mountain where God came down and gave his law to Israel through Moses.",
+    "note": "“Mount” is part of the name Mount Sinai."
+  },
+  "human": {
+    "pos": "noun",
+    "definition": "A person; a man, woman, or child, as opposed to an animal."
+  },
+  "visit": {
+    "pos": "verb",
+    "definition": "To go and see someone. Here it means to bring the punishment for sin upon people."
+  },
+  "lifts": {
+    "pos": "verb",
+    "definition": "Raises something up. Here “lifts up my name with emptiness” means uses God’s name in a false or worthless way."
+  },
+  "false": {
+    "pos": "adjective",
+    "definition": "Not true; dishonest. Here “false testimony” means lying about someone, especially in court."
+  },
+  "steps": {
+    "pos": "plural noun",
+    "definition": "A set of flat surfaces, one above another, for climbing up or down, like stairs."
+  },
+  "sells": {
+    "pos": "verb",
+    "definition": "Gives something to someone in exchange for money."
+  },
+  "acted": {
+    "pos": "verb (past participle)",
+    "definition": "Behaved in a certain way. Here “acted treacherously” means broke trust or was unfaithful."
+  },
+  "rises": {
+    "pos": "verb",
+    "definition": "Gets up, as from a bed or the ground."
+  },
+  "walks": {
+    "pos": "verb",
+    "definition": "Moves along on foot."
+  },
+  "fined": {
+    "pos": "verb (past participle)",
+    "definition": "Made to pay money as a punishment for doing wrong."
+  },
+  "tooth": {
+    "pos": "noun",
+    "definition": "One of the hard white parts in the mouth used for biting and chewing."
+  },
+  "gores": {
+    "pos": "verb",
+    "definition": "Wounds someone by stabbing them with its horns.",
+    "check": true
+  },
+  "owner": {
+    "pos": "noun",
+    "definition": "A person who owns something; the one it belongs to."
+  },
+  "habit": {
+    "pos": "noun",
+    "definition": "Something done again and again, often without thinking."
+  },
+  "opens": {
+    "pos": "verb",
+    "definition": "Uncovers something or makes it no longer closed. Here it means uncovers a cistern, a pit dug to store water."
+  },
+  "risen": {
+    "pos": "verb (past participle)",
+    "definition": "Come up or gone up. Here “the sun has risen” means it is daytime."
+  },
+  "theft": {
+    "pos": "noun",
+    "definition": "The act of stealing."
+  },
+  "graze": {
+    "pos": "verb",
+    "definition": "To eat grass or other plants growing in a field."
+  },
+  "weigh": {
+    "pos": "verb",
+    "definition": "To measure how heavy something is. Here “weigh out silver” means to pay with silver measured on a scale."
+  },
+  "equal": {
+    "pos": "adjective",
+    "definition": "The same in amount, size, or value."
+  },
+  "crowd": {
+    "pos": "noun",
+    "definition": "A large group of people together."
+  },
+  "legal": {
+    "pos": "adjective",
+    "definition": "Having to do with the law or the courts. Here “legal matters” are cases brought before judges."
+  },
+  "hates": {
+    "pos": "verb",
+    "definition": "Strongly dislikes someone or something; is an enemy of someone."
+  },
+  "smash": {
+    "pos": "verb",
+    "definition": "To break something into pieces with force."
+  },
+  "wrote": {
+    "pos": "verb (past tense)",
+    "definition": "Put words down so they could be read."
+  },
+  "aloud": {
+    "pos": "adverb",
+    "definition": "In a voice that others can hear; not silently."
+  },
+  "hides": {
+    "pos": "plural noun",
+    "definition": "The skins of animals, often made into leather."
+  },
+  "poles": {
+    "pos": "plural noun",
+    "definition": "Long, thin, rounded pieces of wood or metal."
+  },
+  "sides": {
+    "pos": "plural noun",
+    "definition": "The left and right parts or outer surfaces of something."
+  },
+  "table": {
+    "pos": "noun",
+    "definition": "A piece of furniture with a flat top supported by legs."
+  },
+  "bulbs": {
+    "pos": "plural noun",
+    "definition": "Round, knob-like parts. Here they are rounded decorations on the lampstand’s branches."
+  },
+  "lamps": {
+    "pos": "plural noun",
+    "definition": "Small containers that burn oil with a wick to give light."
+  },
+  "tongs": {
+    "pos": "plural noun",
+    "definition": "A tool with two arms joined at one end, used to pick up and hold things."
+  },
+  "trays": {
+    "pos": "plural noun",
+    "definition": "Flat, shallow dishes for holding or carrying things."
+  },
+  "loops": {
+    "pos": "plural noun",
+    "definition": "Rings made of cord or thread. Here they were used to join the tabernacle curtains together."
+  },
+  "fifty": {
+    "pos": "number",
+    "definition": "The number 50; five times ten."
+  },
+  "frame": {
+    "pos": "noun",
+    "definition": "A structure of boards that holds something up or gives it shape. Here the frames formed the walls of the tabernacle."
+  },
+  "bases": {
+    "pos": "plural noun",
+    "definition": "The bottom parts that something stands on. Here they were blocks of silver that held up the tabernacle frames."
+  },
+  "hooks": {
+    "pos": "plural noun",
+    "definition": "Curved pieces of metal used to hang or hold things."
+  },
+  "fatty": {
+    "pos": "adjective",
+    "definition": "Full of fat. Here “fatty ashes” are the ashes left after burning the fat of sacrifices."
+  },
+  "forks": {
+    "pos": "plural noun",
+    "definition": "Tools with two or more points. Here “meat forks” were used to handle the meat of sacrifices."
+  },
+  "grate": {
+    "pos": "noun",
+    "definition": "A frame of crossed metal bars. Here it was a bronze network fitted to the altar."
+  },
+  "ledge": {
+    "pos": "noun",
+    "definition": "A narrow shelf or edge that sticks out. Here it is a rim around the altar."
+  },
+  "below": {
+    "pos": "adverb",
+    "definition": "In a lower place; underneath."
+  },
+  "posts": {
+    "pos": "plural noun",
+    "definition": "Strong, upright pieces of wood or metal used to hold something up. Here they held the curtains of the courtyard."
+  },
+  "woven": {
+    "pos": "adjective",
+    "definition": "Made by weaving, that is, by crossing threads over and under each other to make cloth."
+  },
+  "topaz": {
+    "pos": "noun",
+    "definition": "A hard, clear precious stone, often yellow or golden."
+  },
+  "agate": {
+    "pos": "noun",
+    "definition": "A hard stone with bands or stripes of different colors, used in jewelry."
+  },
+  "beryl": {
+    "pos": "noun",
+    "definition": "A hard precious stone, often green, blue, or yellow."
+  },
+  "inner": {
+    "pos": "adjective",
+    "definition": "On the inside; closer to the center."
+  },
+  "bells": {
+    "pos": "plural noun",
+    "definition": "Hollow metal objects shaped like cups that ring when shaken or struck."
+  },
+  "weave": {
+    "pos": "verb",
+    "definition": "To make cloth by crossing threads over and under each other."
+  },
+  "cakes": {
+    "pos": "plural noun",
+    "definition": "Flat, round loaves of baked bread, not the sweet cakes of today."
+  },
+  "liver": {
+    "pos": "noun",
+    "definition": "A large organ in the body that helps digest food and clean the blood."
+  },
+  "thumb": {
+    "pos": "noun",
+    "definition": "The short, thick finger on the side of the hand."
+  },
+  "wafer": {
+    "pos": "noun",
+    "definition": "A very thin, crisp piece of bread."
+  },
+  "plams": {
+    "pos": "plural noun",
+    "definition": "The flat, inner parts of the hands."
+  },
+  "offer": {
+    "pos": "verb",
+    "definition": "To give something to God as an act of worship, such as a sacrifice."
+  },
+  "mixer": {
+    "pos": "noun",
+    "definition": "A person who mixes things together. Here it is someone skilled in blending spices and oil to make perfume."
+  },
+  "mixes": {
+    "pos": "verb",
+    "definition": "Combines things together. Here it means makes a copy of the holy anointing oil."
+  },
+  "skill": {
+    "pos": "noun",
+    "definition": "The ability to do something well, such as a craft."
+  },
+  "shape": {
+    "pos": "noun",
+    "definition": "The outline or form of something. Here the idol was made to look like a calf."
+  },
+  "tried": {
+    "pos": "verb (past tense)",
+    "definition": "Made an effort to do something."
+  },
+  "noise": {
+    "pos": "noun",
+    "definition": "A sound, especially a loud one."
+  },
+  "forth": {
+    "pos": "adverb",
+    "definition": "Forward or onward. Here “back and forth” means going one way and then the other."
+  },
+  "means": {
+    "pos": "noun",
+    "definition": "Ways of doing something. Here “by no means” means not at all, in no way."
+  },
+  "metal": {
+    "pos": "noun",
+    "definition": "A hard material such as gold, silver, bronze, or iron. Here “molten metal” is metal melted and poured into a mold to make an idol."
+  },
+  "fixed": {
+    "pos": "adjective",
+    "definition": "Set or decided ahead of time. Here “the fixed time” is the appointed time for the festival."
+  },
+  "homes": {
+    "pos": "plural noun",
+    "definition": "Houses or places where people live."
+  },
+  "ropes": {
+    "pos": "plural noun",
+    "definition": "Strong, thick cords made by twisting threads or fibers together."
+  },
+  "carve": {
+    "pos": "verb",
+    "definition": "To cut wood or stone into a shape or design."
+  },
+  "sorts": {
+    "pos": "plural noun",
+    "definition": "Kinds or types. Here “all sorts of work” means every kind of work."
+  },
+  "outer": {
+    "pos": "adjective",
+    "definition": "On the outside, or farther from the middle."
+  },
+  "using": {
+    "pos": "verb (-ing form)",
+    "definition": "Putting something to work for a purpose. Here it tells what material the hanging was made with."
+  },
+  "faced": {
+    "pos": "verb (past tense)",
+    "definition": "Turned toward or looked toward something. Here the two cherubim turned toward each other."
+  },
+  "shaft": {
+    "pos": "noun",
+    "definition": "The long, straight main part of something. Here it is the central stem of the lampstand that rises from its base."
+  },
+  "leafy": {
+    "pos": "adjective",
+    "definition": "Shaped like leaves or having leaves. Here it describes the leaf-shaped parts at the bottom of each flower on the lampstand."
+  },
+  "basis": {
+    "pos": "noun",
+    "definition": "The main fact that something is built on. “On the basis of” means using that as the starting point for counting or deciding."
+  },
+  "wires": {
+    "pos": "plural noun",
+    "definition": "Long, thin threads of metal. Here gold was cut into thin threads to weave into cloth."
+  },
+  "upper": {
+    "pos": "adjective",
+    "definition": "Higher; located above something else."
+  },
+  "coats": {
+    "pos": "plural noun",
+    "definition": "Pieces of clothing worn on the upper body. Here they are long linen shirts or robes made for the priests."
+  },
+  "plate": {
+    "pos": "noun",
+    "definition": "A flat, thin piece of metal. Here it is the gold piece engraved with “Holy to Yahweh” that the high priest wore on his turban."
+  },
+  "wring": {
+    "pos": "verb",
+    "definition": "To twist something hard. Here it means to twist off a bird’s head by hand."
+  },
+  "fresh": {
+    "pos": "adjective",
+    "definition": "Newly made, picked, or cut; not old or dried out. Here “fresh-cut” means just cut from the tree."
+  },
+  "sever": {
+    "pos": "verb",
+    "definition": "To cut off completely; to separate. Here the priest was not to pull the bird’s head all the way off."
+  },
+  "drain": {
+    "pos": "verb",
+    "definition": "To let a liquid flow out until little or none is left."
+  },
+  "value": {
+    "pos": "noun",
+    "definition": "How much something is worth, often in money."
+  },
+  "oiled": {
+    "pos": "adjective",
+    "definition": "Made with or covered in oil. Here it describes bread made with olive oil."
+  },
+  "waved": {
+    "pos": "verb (past tense)",
+    "definition": "Moved something back and forth or up and down in the air. Here the offering was moved this way before Yahweh to present it to him."
+  },
+  "uncle": {
+    "pos": "noun",
+    "definition": "The brother of someone’s father or mother."
+  },
+  "cleft": {
+    "pos": "adjective",
+    "definition": "Split into two parts. Here it describes a hoof divided into two toes, like a cow’s or a sheep’s."
+  },
+  "chews": {
+    "pos": "verb",
+    "definition": "Grinds food with the teeth. Here “chews the cud” describes animals like cows that bring up swallowed food and chew it again."
+  },
+  "black": {
+    "pos": "adjective",
+    "definition": "Having the darkest color, like coal or night. Here it names a kind of dark-colored vulture."
+  },
+  "stork": {
+    "pos": "noun",
+    "definition": "A large bird with long legs, a long neck, and a long bill, which wades in shallow water."
+  },
+  "heron": {
+    "pos": "noun",
+    "definition": "A tall wading bird with long legs, a long neck, and a sharp bill, which catches fish in shallow water."
+  },
+  "fours": {
+    "pos": "plural noun",
+    "definition": "Used in the phrase “on all fours,” meaning on four legs, or on hands and knees. Here it describes insects that crawl along the ground."
+  },
+  "mouse": {
+    "pos": "noun",
+    "definition": "A small animal with a pointed nose, small ears, and a long, thin tail."
+  },
+  "gecko": {
+    "pos": "noun",
+    "definition": "A small lizard with sticky pads on its toes that let it climb walls."
+  },
+  "skink": {
+    "pos": "noun",
+    "definition": "A kind of lizard with a smooth, shiny body and short legs."
+  },
+  "stove": {
+    "pos": "noun",
+    "definition": "A device for cooking food over a fire or other heat."
+  },
+  "faded": {
+    "pos": "verb (past participle)",
+    "definition": "Grown paler or less noticeable. Here it describes a skin sore that has become dim."
+  },
+  "looks": {
+    "pos": "verb",
+    "definition": "Turns the eyes toward something in order to see it; examines."
+  },
+  "stays": {
+    "pos": "verb",
+    "definition": "Remains in the same place or condition."
+  },
+  "beard": {
+    "pos": "noun",
+    "definition": "The hair that grows on a man’s chin and cheeks."
+  },
+  "shave": {
+    "pos": "verb",
+    "definition": "To cut off hair close to the skin with a sharp blade."
+  },
+  "itchy": {
+    "pos": "adjective",
+    "definition": "Causing a feeling on the skin that makes a person want to scratch. Here it is the sore area on the head or in the beard."
+  },
+  "spots": {
+    "pos": "plural noun",
+    "definition": "Small areas on a surface that are a different color from what is around them."
+  },
+  "loses": {
+    "pos": "verb",
+    "definition": "No longer has something because it has fallen off, gone away, or been taken."
+  },
+  "bathe": {
+    "pos": "verb",
+    "definition": "To wash the body with water."
+  },
+  "seems": {
+    "pos": "verb",
+    "definition": "Appears to be; gives the impression of being."
+  },
+  "fluid": {
+    "pos": "adjective",
+    "definition": "Able to flow like a liquid. Here “fluid discharge” means liquid that leaks from a man’s body because of an illness.",
+    "check": true
+  },
+  "spits": {
+    "pos": "verb",
+    "definition": "Forces saliva out of the mouth."
+  },
+  "rides": {
+    "pos": "verb",
+    "definition": "Sits on and travels on an animal, such as a donkey or a horse."
+  },
+  "flows": {
+    "pos": "verb",
+    "definition": "Moves along steadily, like a liquid. Here it describes bleeding that keeps going.",
+    "check": true
+  },
+  "dress": {
+    "pos": "verb",
+    "definition": "To put clothes on."
+  },
+  "bucks": {
+    "pos": "plural noun",
+    "definition": "Male animals, such as male goats."
+  },
+  "coals": {
+    "pos": "plural noun",
+    "definition": "Pieces of burning wood or charcoal that glow red and give off heat."
+  },
+  "burns": {
+    "pos": "verb",
+    "definition": "Destroys something with fire."
+  },
+  "fills": {
+    "pos": "verb",
+    "definition": "Makes something full. Here “fills his hand” is a phrase that means appoints someone to serve as a priest."
+  },
+  "idols": {
+    "pos": "plural noun",
+    "definition": "Statues or objects that people worship as gods. Here “goat idols” are false gods worshiped in the form of goats."
+  },
+  "hunts": {
+    "pos": "verb",
+    "definition": "Chases and catches wild animals for food."
+  },
+  "rival": {
+    "pos": "noun",
+    "definition": "Someone who competes with another person for the same thing. Here it means a second wife who would compete with her sister for their husband.",
+    "check": true
+  },
+  "vomit": {
+    "pos": "verb",
+    "definition": "To throw up what is in the stomach. Here the land is pictured as throwing out the people who made it unclean.",
+    "check": true
+  },
+  "block": {
+    "pos": "noun",
+    "definition": "A solid piece of material. Here a “stumbling block” is something put in a person’s way to make them trip and fall."
+  },
+  "incur": {
+    "pos": "verb",
+    "definition": "To bring something bad on yourself, such as blame or punishment."
+  },
+  "breed": {
+    "pos": "verb",
+    "definition": "To make animals mate so they have young."
+  },
+  "patch": {
+    "pos": "noun",
+    "definition": "A small area that is different from what is around it. Here a “bald patch” is a spot on the head shaved bare."
+  },
+  "dwarf": {
+    "pos": "noun",
+    "definition": "A person who is much shorter than usual because of the way the body grew.",
+    "check": true
+  },
+  "scabs": {
+    "pos": "plural noun",
+    "definition": "Rough, crusty patches on the skin caused by sores or a skin disease."
+  },
+  "guest": {
+    "pos": "noun",
+    "definition": "A person staying at someone else’s home. Here it is a foreigner staying with a priest."
+  },
+  "warts": {
+    "pos": "plural noun",
+    "definition": "Small, hard lumps that grow on the skin. Here they are a defect that made an animal unfit to offer."
+  },
+  "sheaf": {
+    "pos": "noun",
+    "definition": "A bundle of grain stalks tied together after harvesting."
+  },
+  "blast": {
+    "pos": "noun",
+    "definition": "A loud, strong sound, such as from a trumpet or horn."
+  },
+  "prune": {
+    "pos": "verb",
+    "definition": "To cut off extra branches or stems so that a plant grows better and gives more fruit."
+  },
+  "vines": {
+    "pos": "plural noun",
+    "definition": "Plants with long, climbing stems. Here they are grapevines."
+  },
+  "ninth": {
+    "pos": "number",
+    "definition": "Coming next after the eighth; number nine in order."
+  },
+  "shaky": {
+    "pos": "adjective",
+    "definition": "Not steady; trembling. Here “his hand is shaky” means he can no longer support himself and has fallen into need."
+  },
+  "usury": {
+    "pos": "noun",
+    "definition": "Charging someone extra for a loan, often an unfair amount."
+  },
+  "buyer": {
+    "pos": "noun",
+    "definition": "A person who buys something. Here it is the person who bought an Israelite as a servant."
+  },
+  "fever": {
+    "pos": "noun",
+    "definition": "A body temperature higher than normal, caused by sickness."
+  },
+  "pride": {
+    "pos": "noun",
+    "definition": "A feeling of being better or stronger than others. Here “the pride of your power” means the strength the people trusted in and boasted about."
+  },
+  "roads": {
+    "pos": "plural noun",
+    "definition": "Paths or ways that people travel along."
+  },
+  "spite": {
+    "pos": "noun",
+    "definition": "Used in the phrase “in spite of,” meaning even though something has happened."
+  },
+  "abhor": {
+    "pos": "verb",
+    "definition": "To hate something very strongly; to find it disgusting."
+  },
+  "enjoy": {
+    "pos": "verb",
+    "definition": "To have and benefit from something good. Here the land “enjoys” its sabbaths by resting without being farmed."
+  },
+  "chase": {
+    "pos": "verb",
+    "definition": "To run after someone to catch them or make them run away."
+  },
+  "homer": {
+    "pos": "noun",
+    "definition": "A large unit for measuring dry things like grain, about 6 bushels or 220 liters.",
+    "check": true
+  },
+  "skull": {
+    "pos": "noun",
+    "definition": "The bones of the head. Here “for the skull” means for each person, counted one head at a time."
+  },
+  "cloth": {
+    "pos": "noun",
+    "definition": "Material made by weaving threads together, such as wool or linen."
+  },
+  "swell": {
+    "pos": "verb",
+    "definition": "To become larger and puffed up, often because of sickness or injury."
+  },
+  "grasp": {
+    "pos": "verb",
+    "definition": "To take hold of something firmly with the hand. Here the priest takes a handful of the offering."
+  },
+  "juice": {
+    "pos": "noun",
+    "definition": "The liquid that comes out of fruit when it is squeezed."
+  },
+  "moist": {
+    "pos": "adjective",
+    "definition": "Slightly wet. Here “moist grapes” means fresh grapes, as opposed to dried ones (raisins)."
+  },
+  "razor": {
+    "pos": "noun",
+    "definition": "A very sharp blade used to shave hair."
+  },
+  "locks": {
+    "pos": "plural noun",
+    "definition": "Long pieces or strands of hair."
+  },
+  "leeks": {
+    "pos": "plural noun",
+    "definition": "Vegetables related to onions, with long white stems and flat green leaves."
+  },
+  "sucks": {
+    "pos": "verb",
+    "definition": "Draws liquid into the mouth. Here “the one who sucks” means a nursing baby."
+  },
+  "short": {
+    "pos": "adjective",
+    "definition": "Not long. Here Yahweh asks if his hand is too short, meaning whether he is too weak to do what he promised."
+  },
+  "spurn": {
+    "pos": "verb",
+    "definition": "To reject someone with scorn; to treat someone as worthless."
+  },
+  "fully": {
+    "pos": "adverb",
+    "definition": "Completely; in every way. Here “fully after me” means Caleb followed Yahweh with his whole heart."
+  },
+  "smote": {
+    "pos": "verb (past tense)",
+    "definition": "Struck hard; attacked and defeated. An old form of “struck.”"
+  },
+  "stray": {
+    "pos": "verb",
+    "definition": "To wander away from the right path. Here it means to disobey by mistake, without meaning to."
+  },
+  "gouge": {
+    "pos": "verb",
+    "definition": "To dig something out with force. Here angry men ask if Moses means to blind them, perhaps meaning to fool them.",
+    "check": true
+  },
+  "strip": {
+    "pos": "verb",
+    "definition": "To take off someone’s clothing or covering. Here it means to remove Aaron’s priestly garments."
+  },
+  "fiery": {
+    "pos": "adjective",
+    "definition": "Like fire; burning. Here it describes poisonous snakes whose bite may have burned like fire."
+  },
+  "wadis": {
+    "pos": "plural noun",
+    "definition": "Valleys or stream beds that are dry most of the year but fill with water in the rainy season."
+  },
+  "leans": {
+    "pos": "verb",
+    "definition": "Slopes or bends toward something. Here the slope of the valleys stretches toward Moab’s border."
+  },
+  "licks": {
+    "pos": "verb",
+    "definition": "Passes the tongue over something. Here “licks up” means eats up completely, like an ox grazing a field."
+  },
+  "grant": {
+    "pos": "verb",
+    "definition": "To give or allow. Here Yahweh did not allow Balaam to go."
+  },
+  "shows": {
+    "pos": "verb",
+    "definition": "Lets someone see or know something; reveals."
+  },
+  "rocks": {
+    "pos": "plural noun",
+    "definition": "Large stones, or high places made of stone. Here “the head of the rocks” means the top of rocky cliffs."
+  },
+  "shout": {
+    "pos": "noun",
+    "definition": "A loud cry. Here it is the people’s glad cry honoring their king."
+  },
+  "omens": {
+    "pos": "plural noun",
+    "definition": "Signs that people believed could tell the future. Here Balaam had looked for them to learn what to say."
+  },
+  "aloes": {
+    "pos": "plural noun",
+    "definition": "Trees with sweet-smelling wood."
+  },
+  "cliff": {
+    "pos": "noun",
+    "definition": "A high, steep wall of rock."
+  },
+  "domed": {
+    "pos": "adjective",
+    "definition": "Having a rounded top, like an upside-down bowl. Here it describes a tent with a curved roof."
+  },
+  "binds": {
+    "pos": "verb",
+    "definition": "Ties up or holds firmly. Here “binds a binding vow” means makes a promise that she must keep."
+  },
+  "equip": {
+    "pos": "verb",
+    "definition": "To supply with the tools or weapons needed. Here the men are to arm themselves for war."
+  },
+  "waged": {
+    "pos": "verb (past tense)",
+    "definition": "Carried on, as in a war or fight."
+  },
+  "booty": {
+    "pos": "noun",
+    "definition": "Things taken from an enemy after defeating them in war, such as goods, animals, and people."
+  },
+  "craft": {
+    "pos": "noun",
+    "definition": "Skilled work done by hand. Here an “object of craft” is jewelry or another skillfully made thing."
+  },
+  "cross": {
+    "pos": "verb",
+    "definition": "To go from one side to the other, such as across a river."
+  },
+  "brood": {
+    "pos": "noun",
+    "definition": "A family of young animals or children. Here it is used in a negative way for a group of sinful people."
+  },
+  "drops": {
+    "pos": "verb",
+    "definition": "Lets something fall."
+  },
+  "flees": {
+    "pos": "verb",
+    "definition": "Runs away from danger."
+  },
+  "loads": {
+    "pos": "plural noun",
+    "definition": "Heavy things that are carried. Here Moses means the heavy work of leading and caring for the people."
+  },
+  "alike": {
+    "pos": "adverb",
+    "definition": "In the same way; equally."
+  },
+  "brook": {
+    "pos": "noun",
+    "definition": "A small stream of water."
+  },
+  "begin": {
+    "pos": "verb",
+    "definition": "To start doing something."
+  },
+  "sixty": {
+    "pos": "number",
+    "definition": "The number 60, six times ten. Here “sixty-six” means 66."
+  },
+  "armed": {
+    "pos": "adjective",
+    "definition": "Carrying weapons; ready for battle."
+  },
+  "works": {
+    "pos": "plural noun",
+    "definition": "Things that someone has done or made. Here they are Yahweh’s great and powerful acts."
+  },
+  "clung": {
+    "pos": "verb (past tense)",
+    "definition": "Held on tightly. Here it means stayed loyal to Yahweh and did not turn away."
+  },
+  "learn": {
+    "pos": "verb",
+    "definition": "To come to know or understand something by being taught or by experience."
+  },
+  "rules": {
+    "pos": "plural noun",
+    "definition": "Commands or decisions that tell people what they must do. Here they are the laws Yahweh gave Israel."
+  },
+  "flies": {
+    "pos": "verb",
+    "definition": "Moves through the air with wings."
+  },
+  "adore": {
+    "pos": "verb",
+    "definition": "To worship and show great love for. Here it means honoring the sun, moon, and stars as gods."
+  },
+  "cares": {
+    "pos": "verb",
+    "definition": "Watches over and looks after something because it matters."
+  },
+  "grass": {
+    "pos": "noun",
+    "definition": "Green plants with narrow leaves that cover fields and that cattle eat."
+  },
+  "tread": {
+    "pos": "verb",
+    "definition": "To step or walk on."
+  },
+  "stick": {
+    "pos": "verb",
+    "definition": "To stay attached to something. Here it means no one should keep any of those things for himself."
+  },
+  "towns": {
+    "pos": "plural noun",
+    "definition": "Places where people live together, smaller than cities. Here “within your towns” means living in your community."
+  },
+  "debts": {
+    "pos": "plural noun",
+    "definition": "Money or things that one person owes to another."
+  },
+  "exist": {
+    "pos": "verb",
+    "definition": "To be real or present. Here “cease to exist” means stop being found."
+  },
+  "needy": {
+    "pos": "noun",
+    "definition": "People who are poor and do not have what they need to live."
+  },
+  "tells": {
+    "pos": "verb",
+    "definition": "Says or makes known. Here “tells fortunes” means claims to tell the future by magic or signs."
+  },
+  "reads": {
+    "pos": "verb",
+    "definition": "Looks at and understands writing or signs. Here it means claiming to learn the future from signs found in a cup."
+  },
+  "casts": {
+    "pos": "verb",
+    "definition": "Throws. Here “casts spells” means uses magic words to try to control people or events."
+  },
+  "talks": {
+    "pos": "verb",
+    "definition": "Speaks with someone. Here it means trying to speak with the spirits of dead people."
+  },
+  "occur": {
+    "pos": "verb",
+    "definition": "To happen or take place."
+  },
+  "slips": {
+    "pos": "verb",
+    "definition": "Slides suddenly out of place."
+  },
+  "march": {
+    "pos": "verb",
+    "definition": "To walk with steady steps, as soldiers do when going to battle."
+  },
+  "faint": {
+    "pos": "verb",
+    "definition": "To grow weak or lose courage. Here it means to become afraid."
+  },
+  "marry": {
+    "pos": "verb",
+    "definition": "To become someone’s husband or wife."
+  },
+  "nails": {
+    "pos": "plural noun",
+    "definition": "The hard, thin coverings at the ends of the fingers and toes."
+  },
+  "cloak": {
+    "pos": "noun",
+    "definition": "A loose outer garment worn over other clothes, like a coat without sleeves."
+  },
+  "proof": {
+    "pos": "noun",
+    "definition": "Something that shows a claim is true. Here a husband claims he found no sign that his new wife was a virgin.",
+    "check": true
+  },
+  "squat": {
+    "pos": "verb",
+    "definition": "To bend the knees and crouch low, close to the ground.",
+    "check": true
+  },
+  "pluck": {
+    "pos": "verb",
+    "definition": "To pull off or pick with the fingers."
+  },
+  "sends": {
+    "pos": "verb",
+    "definition": "Makes someone go somewhere. Here “sends her out” means makes her leave his house in divorce."
+  },
+  "cheer": {
+    "pos": "verb",
+    "definition": "To make someone happy. Here a new husband stays home for a year to bring joy to his wife."
+  },
+  "fetch": {
+    "pos": "verb",
+    "definition": "To go and get something and bring it back."
+  },
+  "court": {
+    "pos": "noun",
+    "definition": "A place where judges hear disputes and decide who is right."
+  },
+  "blows": {
+    "pos": "plural noun",
+    "definition": "Hard hits, as with a hand, stick, or whip.",
+    "check": true
+  },
+  "crime": {
+    "pos": "noun",
+    "definition": "An act that breaks the law."
+  },
+  "barns": {
+    "pos": "plural noun",
+    "definition": "Buildings for storing grain and other harvested crops."
+  },
+  "grope": {
+    "pos": "verb",
+    "definition": "To feel about with the hands because one cannot see."
+  },
+  "seize": {
+    "pos": "verb",
+    "definition": "To take hold of suddenly and by force.",
+    "check": true
+  },
+  "cured": {
+    "pos": "verb (past participle)",
+    "definition": "Healed; made well from a sickness."
+  },
+  "doubt": {
+    "pos": "noun",
+    "definition": "A feeling of not being sure. Here “hang in doubt” means always being unsure whether one will stay alive."
+  },
+  "route": {
+    "pos": "noun",
+    "definition": "A way or path taken to travel from one place to another."
+  },
+  "draws": {
+    "pos": "verb",
+    "definition": "Pulls something out. Here “draws water” means lifts water up out of a well."
+  },
+  "evils": {
+    "pos": "plural noun",
+    "definition": "Harmful or terrible things that happen to people; disasters."
+  },
+  "plans": {
+    "pos": "plural noun",
+    "definition": "Ideas about what someone intends to do. Here Yahweh knows what the people are already thinking of doing."
+  },
+  "stiff": {
+    "pos": "adjective",
+    "definition": "Hard to bend. Here “stiff-necked” describes people who are stubborn and refuse to obey."
+  },
+  "paths": {
+    "pos": "plural noun",
+    "definition": "Ways or tracks to walk on. Here “his paths” means the ways God acts."
+  },
+  "apple": {
+    "pos": "noun",
+    "definition": "The pupil, the dark center of the eye. “The apple of his eye” pictures someone very precious and carefully protected."
+  },
+  "hairs": {
+    "pos": "plural noun",
+    "definition": "Thin threads that grow from the skin and head. Here “a man of gray hairs” means an old man."
+  },
+  "admit": {
+    "pos": "verb",
+    "definition": "To agree that something is true, often unwillingly."
+  },
+  "venom": {
+    "pos": "noun",
+    "definition": "Poison made by some snakes, spiders, and other animals, passed on by a bite or sting."
+  },
+  "range": {
+    "pos": "noun",
+    "definition": "A line or group of mountains."
+  },
+  "leaps": {
+    "pos": "verb",
+    "definition": "Jumps high or far, often suddenly."
+  },
+  "fords": {
+    "pos": "plural noun",
+    "definition": "Shallow places in a river where people can walk across."
+  },
+  "doors": {
+    "pos": "plural noun",
+    "definition": "Movable panels that open and close the entrance to a building or room."
+  },
+  "soles": {
+    "pos": "plural noun",
+    "definition": "The bottoms of the feet."
+  },
+  "banks": {
+    "pos": "plural noun",
+    "definition": "The raised ground along the sides of a river."
+  },
+  "spied": {
+    "pos": "verb (past participle)",
+    "definition": "Searched secretly to learn about a place or people. Here “spied out the land” means secretly explored it."
+  },
+  "mound": {
+    "pos": "noun",
+    "definition": "A pile or heap of earth, stones, or ruins. Here Ai became a heap of ruins forever."
+  },
+  "coast": {
+    "pos": "noun",
+    "definition": "The land along the edge of a sea. Here “the great sea” is the Mediterranean Sea."
+  },
+  "necks": {
+    "pos": "plural noun",
+    "definition": "The parts of the body between the head and the shoulders. Here putting feet on the kings’ necks showed complete victory over them."
+  },
+  "exits": {
+    "pos": "plural noun",
+    "definition": "Ways out or ending points. Here it means the place where the border ended, at the sea."
+  },
+  "slack": {
+    "pos": "adjective",
+    "definition": "Lazy, slow, or careless. Here it means slow to act."
+  },
+  "smite": {
+    "pos": "verb",
+    "definition": "To strike hard; to attack and defeat. An old word for “strike.”"
+  },
+  "baals": {
+    "pos": "name",
+    "definition": "The idols or local forms of Baal, a false god worshiped by the Canaanites and other nearby peoples.",
+    "check": true
+  },
+  "blade": {
+    "pos": "noun",
+    "definition": "The flat, sharp cutting part of a sword or knife."
+  },
+  "porch": {
+    "pos": "noun",
+    "definition": "A covered area at the entrance of a building."
+  },
+  "draft": {
+    "pos": "verb",
+    "definition": "To gather and call up men to serve as soldiers."
+  },
+  "point": {
+    "pos": "noun",
+    "definition": "A particular moment or stage. Here “up to the point that” means until."
+  },
+  "music": {
+    "pos": "noun",
+    "definition": "Sounds of singing or instruments that are pleasing to hear. Here “make music” means to sing and play in praise."
+  },
+  "rural": {
+    "pos": "adjective",
+    "definition": "Having to do with the countryside and small villages rather than cities. Here it means people who lived in unwalled villages."
+  },
+  "awake": {
+    "pos": "verb",
+    "definition": "To wake up, or to become alert and ready to act. Here it is a call to Deborah to rise up and sing."
+  },
+  "utter": {
+    "pos": "verb",
+    "definition": "To say or speak out loud. Here “utter a song” means sing it."
+  },
+  "wield": {
+    "pos": "verb",
+    "definition": "To hold and use something, such as a weapon or tool. Here it describes leaders who carry a staff as a sign of authority."
+  },
+  "caves": {
+    "pos": "plural noun",
+    "definition": "Large, hollow spaces in the side of a hill or under the ground."
+  },
+  "broth": {
+    "pos": "noun",
+    "definition": "The liquid in which meat has been boiled."
+  },
+  "usual": {
+    "pos": "adjective",
+    "definition": "Normal; the way something is commonly done."
+  },
+  "tears": {
+    "pos": "verb",
+    "definition": "Pulls apart by force. Here “tears down” means destroys."
+  },
+  "wrung": {
+    "pos": "verb (past tense)",
+    "definition": "Twisted or squeezed to force liquid out."
+  },
+  "knelt": {
+    "pos": "verb (past tense)",
+    "definition": "Went down on one or both knees."
+  },
+  "armor": {
+    "pos": "noun",
+    "definition": "Protective covering worn in battle. Here an “armor bearer” is a servant who carried his master’s weapons and shield."
+  },
+  "shade": {
+    "pos": "noun",
+    "definition": "An area sheltered from the sun, such as under a tree. Here it is a picture of protection."
+  },
+  "units": {
+    "pos": "plural noun",
+    "definition": "Groups that make up a larger whole. Here they are companies of soldiers."
+  },
+  "lions": {
+    "pos": "plural noun",
+    "definition": "Large, powerful wild cats with golden-brown fur; the males have a thick mane."
+  },
+  "eater": {
+    "pos": "noun",
+    "definition": "One who eats. In Samson’s riddle, the eater is the lion."
+  },
+  "foxes": {
+    "pos": "plural noun",
+    "definition": "Small wild animals in the dog family with pointed ears, a pointed nose, and a bushy tail."
+  },
+  "tails": {
+    "pos": "plural noun",
+    "definition": "The parts at the back ends of animals’ bodies that stick out and can move."
+  },
+  "stack": {
+    "pos": "noun",
+    "definition": "A pile of things placed one on top of another. Here it is a pile of harvested grain bundles."
+  },
+  "bands": {
+    "pos": "plural noun",
+    "definition": "Strips of material used to tie something. Here they are the ropes tied around Samson’s hands."
+  },
+  "heaps": {
+    "pos": "plural noun",
+    "definition": "Large piles. Here Samson speaks of the many enemies he defeated, lying in piles.",
+    "check": true
+  },
+  "fiber": {
+    "pos": "noun",
+    "definition": "A thin thread of plant or animal material. Here “flax fiber” is the thread used to make linen and lamp wicks."
+  },
+  "vexed": {
+    "pos": "verb (past participle)",
+    "definition": "Troubled and annoyed. Here Samson was worn out by Delilah’s constant pressure."
+  },
+  "scout": {
+    "pos": "verb",
+    "definition": "To explore an area to gather information about it."
+  },
+  "catle": {
+    "pos": "plural noun",
+    "definition": "Farm animals such as cows, sheep, and goats; livestock."
+  },
+  "plaza": {
+    "pos": "noun",
+    "definition": "An open public square in a town or city."
+  },
+  "sling": {
+    "pos": "verb",
+    "definition": "To throw a stone using a sling, a strap with a pouch that is swung to hurl the stone."
+  },
+  "lured": {
+    "pos": "verb (past participle)",
+    "definition": "Drawn away by a trick. Here the men of Benjamin were tempted to chase Israel away from the city."
+  },
+  "lines": {
+    "pos": "plural noun",
+    "definition": "Rows of people or things. Here “battle lines” are rows of soldiers set up for fighting."
+  },
+  "dance": {
+    "pos": "verb",
+    "definition": "To move the body in rhythm, often to music, to celebrate."
+  },
+  "catch": {
+    "pos": "verb",
+    "definition": "To take hold of someone or something that is moving. Here the men of Benjamin are told to take wives from the young women dancing.",
+    "check": true
+  },
+  "argue": {
+    "pos": "verb",
+    "definition": "To speak against someone in a disagreement; to complain or protest."
+  },
+  "press": {
+    "pos": "verb",
+    "definition": "To urge someone strongly to do something."
+  },
+  "exact": {
+    "pos": "adjective",
+    "definition": "Correct in every detail; precise. Here it means the very spot where he would lie down."
+  },
+  "often": {
+    "pos": "adverb",
+    "definition": "Many times. Here “as often as” means every time."
+  },
+  "lowly": {
+    "pos": "noun",
+    "definition": "People who are poor or humble, with little power or honor."
+  },
+  "trash": {
+    "pos": "noun",
+    "definition": "Things thrown away as useless. Here the “trash heap” pictures the lowest, poorest place a person could be."
+  },
+  "loyal": {
+    "pos": "adjective",
+    "definition": "Faithful and true to someone. Here “his loyal ones” are the people who stay faithful to Yahweh."
+  },
+  "lined": {
+    "pos": "verb (past tense)",
+    "definition": "Formed rows. Here “lined up” means arranged their soldiers for battle."
+  },
+  "pains": {
+    "pos": "plural noun",
+    "definition": "Feelings of hurt in the body. Here they are the pains of giving birth."
+  },
+  "cooks": {
+    "pos": "plural noun",
+    "definition": "People who prepare food for eating."
+  },
+  "flask": {
+    "pos": "noun",
+    "definition": "A small bottle or container for liquid. Here it held olive oil used to anoint Saul."
+  },
+  "saves": {
+    "pos": "verb",
+    "definition": "Rescues someone from danger or harm."
+  },
+  "renew": {
+    "pos": "verb",
+    "definition": "To make new again or start again. Here it means to confirm Saul as king once more."
+  },
+  "wiith": {
+    "pos": "preposition",
+    "definition": "Used to connect words, as in being together, using something, or concerning something. Here “with respect to abundance” means in number."
+  },
+  "picks": {
+    "pos": "plural noun",
+    "definition": "Tools with a heavy, pointed metal head on a long handle, used for digging and breaking up hard ground.",
+    "check": true
+  },
+  "goads": {
+    "pos": "plural noun",
+    "definition": "Long, pointed sticks used to poke cattle to make them keep moving."
+  },
+  "holes": {
+    "pos": "plural noun",
+    "definition": "Hollow places or openings in the ground. Here they are the caves and holes where Israelites were hiding."
+  },
+  "noted": {
+    "pos": "verb (past participle)",
+    "definition": "Paid attention to and remembered."
+  },
+  "bonds": {
+    "pos": "plural noun",
+    "definition": "Chains or ropes used to hold a prisoner."
+  },
+  "ruddy": {
+    "pos": "adjective",
+    "definition": "Having a healthy, reddish color in the face or skin."
+  },
+  "ranks": {
+    "pos": "plural noun",
+    "definition": "Rows or lines of soldiers. Here it means Israel’s army lined up for battle."
+  },
+  "taunt": {
+    "pos": "verb",
+    "definition": "To mock or insult someone to make them angry or afraid."
+  },
+  "pouch": {
+    "pos": "noun",
+    "definition": "A small bag. Here it is the shepherd’s bag where David put the stones."
+  },
+  "slung": {
+    "pos": "verb (past tense)",
+    "definition": "Threw a stone using a sling. Here David hurled a stone at the Philistine."
+  },
+  "quilt": {
+    "pos": "noun",
+    "definition": "A thick, warm bed covering. Here it was made of goat hair and put where a person’s head would be.",
+    "check": true
+  },
+  "harsh": {
+    "pos": "adjective",
+    "definition": "Rough and unkind; severe."
+  },
+  "arrow": {
+    "pos": "noun",
+    "definition": "A thin, straight stick with a sharp point at one end, shot from a bow."
+  },
+  "marks": {
+    "pos": "plural noun",
+    "definition": "Lines or signs drawn or scratched on a surface. Here David scratched on the gate doors while pretending to be out of his mind."
+  },
+  "seeks": {
+    "pos": "verb",
+    "definition": "Looks for or tries to get. Here “seeks my life” means tries to kill me."
+  },
+  "seige": {
+    "pos": "noun",
+    "definition": "Surrounding a city or place with an army to force the people inside to give up. Here “lay siege” means surround and attack."
+  },
+  "girls": {
+    "pos": "plural noun",
+    "definition": "Young females. Here “servant girls” are young women who served Abigail."
+  },
+  "stall": {
+    "pos": "noun",
+    "definition": "A small closed area in a barn where an animal is kept and fed. Here “a calf of the stall” is a calf kept there to be fattened."
+  },
+  "troop": {
+    "pos": "noun",
+    "definition": "A group of soldiers or raiders. Here it is the band of Amalekite raiders David was chasing."
+  },
+  "slice": {
+    "pos": "noun",
+    "definition": "A thin, flat piece cut from something larger. Here it is a piece of pressed fig cake."
+  },
+  "stuck": {
+    "pos": "verb (past tense)",
+    "definition": "Stayed very close to. Here “stuck close to” means the Philistines kept pressing hard on Saul and his sons in battle."
+  },
+  "agony": {
+    "pos": "noun",
+    "definition": "Very great pain or distress."
+  },
+  "exult": {
+    "pos": "verb",
+    "definition": "To be very glad and celebrate, especially over a victory."
+  },
+  "swift": {
+    "pos": "adjective",
+    "definition": "Able to move very fast."
+  },
+  "fault": {
+    "pos": "noun",
+    "definition": "A wrong act or offense that someone is blamed for."
+  },
+  "woods": {
+    "pos": "plural noun",
+    "definition": "Areas thick with trees; a grove or forest. Here it means a group of balsam trees."
+  },
+  "lyres": {
+    "pos": "plural noun",
+    "definition": "Stringed musical instruments, like small harps, played by plucking the strings."
+  },
+  "error": {
+    "pos": "noun",
+    "definition": "A mistake or wrong act. Here it is Uzzah’s wrong act of taking hold of the Box of the Covenant."
+  },
+  "crude": {
+    "pos": "adjective",
+    "definition": "Rough, rude and without self-respect or good manners. Here it describes worthless, shameless men.",
+    "check": true
+  },
+  "greet": {
+    "pos": "verb",
+    "definition": "To meet and welcome someone, often with kind words."
+  },
+  "raged": {
+    "pos": "verb (past tense)",
+    "definition": "Spoke or acted with great anger."
+  },
+  "broad": {
+    "pos": "adjective",
+    "definition": "Wide; full. Here “broad daylight” means full daylight, openly where everyone can see."
+  },
+  "kilns": {
+    "pos": "plural noun",
+    "definition": "Ovens or furnaces used to bake bricks or pottery until hard."
+  },
+  "fools": {
+    "pos": "plural noun",
+    "definition": "People who act without wisdom or good sense. Here it means people who do shameful, wicked things."
+  },
+  "brave": {
+    "pos": "adjective",
+    "definition": "Ready to face danger or pain without fear."
+  },
+  "sands": {
+    "pos": "plural noun",
+    "definition": "Tiny grains of crushed rock, as found on beaches. Here “as numerous as the sands” means too many to count."
+  },
+  "beans": {
+    "pos": "plural noun",
+    "definition": "Large seeds of certain plants, cooked and eaten as food."
+  },
+  "sneak": {
+    "pos": "verb",
+    "definition": "To go somewhere quietly so as not to be noticed."
+  },
+  "needs": {
+    "pos": "plural noun",
+    "definition": "Things a person must have to live, such as food and clothing."
+  },
+  "knock": {
+    "pos": "verb",
+    "definition": "To strike something. Here “knock it down” means to make the wall fall by hitting it."
+  },
+  "waves": {
+    "pos": "plural noun",
+    "definition": "Moving ridges of water on the sea. Here death is pictured as waves that surround a person and threaten to drown him."
+  },
+  "bolts": {
+    "pos": "plural noun",
+    "definition": "Sudden flashes of lightning. Here God’s lightning is pictured like arrows he shoots."
+  },
+  "proud": {
+    "pos": "adjective",
+    "definition": "Thinking too highly of oneself; arrogant. Here “the proud” means proud people."
+  },
+  "leads": {
+    "pos": "verb",
+    "definition": "Guides or shows the way."
+  },
+  "feats": {
+    "pos": "plural noun",
+    "definition": "Brave acts that take great strength or skill."
+  },
+  "quite": {
+    "pos": "adverb",
+    "definition": "Completely; fully. Here “not quite as highly” means not as highly."
+  },
+  "total": {
+    "pos": "adjective",
+    "definition": "Complete; counting everything."
+  },
+  "final": {
+    "pos": "adjective",
+    "definition": "Settled and not able to be changed. Here the king’s word overruled Joab and the army commanders."
+  },
+  "yokes": {
+    "pos": "plural noun",
+    "definition": "Wooden bars or frames fitted over the necks of two animals, such as oxen, so they can pull a load together."
+  },
+  "costs": {
+    "pos": "verb",
+    "definition": "Requires a payment of. Here David refuses to offer anything that he has not paid for."
+  },
+  "noisy": {
+    "pos": "adjective",
+    "definition": "Full of loud sound."
+  },
+  "wiser": {
+    "pos": "adjective",
+    "definition": "Having more wisdom; better able to understand and judge what is right."
+  },
+  "rafts": {
+    "pos": "plural noun",
+    "definition": "Flat floating platforms, often made by tying logs together, used to carry things over water. Here the cut logs themselves were floated along the coast."
+  },
+  "hewed": {
+    "pos": "verb (past tense)",
+    "definition": "Cut or shaped wood or stone with a tool such as an axe or chisel."
+  },
+  "level": {
+    "pos": "noun",
+    "definition": "One floor or story of a building."
+  },
+  "beams": {
+    "pos": "plural noun",
+    "definition": "Long, thick pieces of wood used to hold up a roof or floor."
+  },
+  "eaves": {
+    "pos": "plural noun",
+    "definition": "The lower edges of a roof that stick out past the walls. Here it means the top of the walls."
+  },
+  "baths": {
+    "pos": "plural noun",
+    "definition": "Units for measuring liquids, each about 22 liters (about 6 gallons)."
+  },
+  "axles": {
+    "pos": "plural noun",
+    "definition": "Rods or bars on which wheels turn."
+  },
+  "wheel": {
+    "pos": "noun",
+    "definition": "A round frame or disk that turns on an axle so that something can roll."
+  },
+  "fleet": {
+    "pos": "noun",
+    "definition": "A group of ships under one owner or command."
+  },
+  "happy": {
+    "pos": "adjective",
+    "definition": "Glad; also blessed or fortunate. Here it means fortunate or blessed."
+  },
+  "spice": {
+    "pos": "noun",
+    "definition": "A plant product, such as dried bark, seeds or sap, with a strong smell or taste, used in food, perfume or incense."
+  },
+  "almug": {
+    "pos": "noun",
+    "definition": "A kind of costly wood brought by ship from Ophir. The exact kind of tree is not known."
+  },
+  "minas": {
+    "pos": "plural noun",
+    "definition": "Units of weight for precious metals; one mina was about 550 grams (about 1¼ pounds)."
+  },
+  "ivory": {
+    "pos": "noun",
+    "definition": "The hard, creamy-white material of elephant tusks, prized for fine carving and decoration."
+  },
+  "mules": {
+    "pos": "plural noun",
+    "definition": "Animals born to a male donkey and a female horse, used for riding and carrying loads."
+  },
+  "whips": {
+    "pos": "plural noun",
+    "definition": "Cords or straps attached to a handle, used for beating people or animals."
+  },
+  "sways": {
+    "pos": "verb",
+    "definition": "Moves slowly back and forth."
+  },
+  "layed": {
+    "pos": "verb (past tense)",
+    "definition": "Rested in a lying position. Here “lay down with his fathers” means he died and joined his ancestors in death."
+  },
+  "broom": {
+    "pos": "noun",
+    "definition": "A desert bush with long, thin branches, often the only shade in dry country."
+  },
+  "boast": {
+    "pos": "verb",
+    "definition": "To talk with too much pride about oneself or one’s deeds."
+  },
+  "cheek": {
+    "pos": "noun",
+    "definition": "The side of the face below the eye."
+  },
+  "hilez": {
+    "pos": "name",
+    "definition": "A town given, along with its pasturelands, to the priests descended from Aaron. It is also called Holon.",
+    "check": true
+  },
+  "swung": {
+    "pos": "verb (past tense)",
+    "definition": "Moved something in a wide curve, as when striking with a weapon."
+  },
+  "peope": {
+    "pos": "plural noun",
+    "definition": "Human beings as a group. Here it means the Israelite soldiers."
+  },
+  "unity": {
+    "pos": "noun",
+    "definition": "Being joined together as one in purpose and loyalty."
+  },
+  "helps": {
+    "pos": "verb",
+    "definition": "Gives aid or support to."
+  },
+  "thank": {
+    "pos": "verb",
+    "definition": "To tell someone you are grateful. Here it means to give thanks to God in worship."
+  },
+  "sawed": {
+    "pos": "verb (past tense)",
+    "definition": "Cut with a saw, a tool with a toothed blade."
+  },
+  "sharp": {
+    "pos": "adjective",
+    "definition": "Having a thin edge or fine point that can cut or pierce."
+  },
+  "doers": {
+    "pos": "plural noun",
+    "definition": "People who do something. Here “doers of work” means workers."
+  },
+  "moons": {
+    "pos": "plural noun",
+    "definition": "The moon’s monthly cycles. Here “new moons” means the first day of each month, which Israel kept with special offerings."
+  },
+  "algum": {
+    "pos": "noun",
+    "definition": "A kind of costly wood, also called almug. The exact kind of tree is not known."
+  },
+  "rinse": {
+    "pos": "verb",
+    "definition": "To wash something with clean water."
+  },
+  "lofty": {
+    "pos": "adjective",
+    "definition": "Very high; tall and grand."
+  },
+  "prays": {
+    "pos": "verb",
+    "definition": "Speaks to God, asking for help or giving thanks and praise."
+  },
+  "robes": {
+    "pos": "plural noun",
+    "definition": "Long, loose outer garments."
+  },
+  "chest": {
+    "pos": "noun",
+    "definition": "A large, strong box with a lid, used for storing things."
+  },
+  "scoll": {
+    "pos": "noun",
+    "definition": "A long roll of writing material, such as leather or papyrus, used as a book. Here it means the written law of Moses."
+  },
+  "seers": {
+    "pos": "plural noun",
+    "definition": "Prophets; people to whom God showed things and who told others what he revealed."
+  },
+  "hozai": {
+    "pos": "name",
+    "definition": "A person whose written records, called the Words of Hozai, told about King Manasseh. The name may also be read as “the seers.”",
+    "check": true
+  },
+  "unitl": {
+    "pos": "preposition",
+    "definition": "Up to the time or place of. Here it means as far as."
+  },
+  "dirge": {
+    "pos": "noun",
+    "definition": "A sad song or poem of mourning for someone who has died."
+  },
+  "books": {
+    "pos": "plural noun",
+    "definition": "Written records. Here “the house of the books” means the place where the king’s records were kept."
+  },
+  "layer": {
+    "pos": "noun",
+    "definition": "One thickness or row of material laid on top of another."
+  },
+  "edict": {
+    "pos": "noun",
+    "definition": "An official order or law given by a king or ruler."
+  },
+  "erect": {
+    "pos": "adjective",
+    "definition": "Standing straight up. Here it describes the beam set upright, on which a lawbreaker would be put to death.",
+    "check": true
+  },
+  "rains": {
+    "pos": "plural noun",
+    "definition": "Showers of water falling from the clouds. Here it means heavy winter rains."
+  },
+  "hozeh": {
+    "pos": "name",
+    "definition": "Kol-Hozeh, the father of Shallun, who rebuilt a gate of Jerusalem’s wall in Nehemiah’s time.",
+    "note": "“Hozeh” is part of the name Kol-Hozeh."
+  },
+  "pearl": {
+    "pos": "noun",
+    "definition": "A smooth, shiny, white gem that grows inside some shellfish."
+  },
+  "mares": {
+    "pos": "plural noun",
+    "definition": "Female horses. Here “sons of the mares” means young horses bred for the king’s service."
+  },
+  "areas": {
+    "pos": "plural noun",
+    "definition": "Parts of a land or region. Here “open areas” means country places without city walls."
+  },
+  "unite": {
+    "pos": "verb",
+    "definition": "To join together as one. Here it means people who joined themselves to the Jews."
+  },
+  "fasts": {
+    "pos": "plural noun",
+    "definition": "Times of going without food, often to mourn or to pray."
+  },
+  "claim": {
+    "pos": "verb",
+    "definition": "To take something as one’s own."
+  },
+  "tombs": {
+    "pos": "plural noun",
+    "definition": "Graves or buildings where the dead are buried."
+  },
+  "longs": {
+    "pos": "verb",
+    "definition": "Wants something very much."
+  },
+  "tries": {
+    "pos": "verb",
+    "definition": "Makes an effort; attempts."
+  },
+  "silly": {
+    "pos": "adjective",
+    "definition": "Lacking good sense and easily fooled. Here “the silly one” means a foolish, simple person."
+  },
+  "traps": {
+    "pos": "verb",
+    "definition": "Catches someone so they cannot escape, as with a trap."
+  },
+  "shuts": {
+    "pos": "verb",
+    "definition": "Closes."
+  },
+  "array": {
+    "pos": "noun",
+    "definition": "An orderly arrangement, especially of soldiers lined up for battle. Here God’s terrors are pictured as an army lined up against Job."
+  },
+  "crush": {
+    "pos": "verb",
+    "definition": "To press or strike something so hard that it breaks or is destroyed."
+  },
+  "clods": {
+    "pos": "plural noun",
+    "definition": "Lumps of earth or dirt."
+  },
+  "sores": {
+    "pos": "plural noun",
+    "definition": "Painful, broken or infected places on the skin."
+  },
+  "scare": {
+    "pos": "verb",
+    "definition": "To make someone afraid."
+  },
+  "marsh": {
+    "pos": "noun",
+    "definition": "Low, wet ground where reeds and other water plants grow."
+  },
+  "roots": {
+    "pos": "plural noun",
+    "definition": "The parts of a plant that grow down into the ground and take in water."
+  },
+  "prove": {
+    "pos": "verb",
+    "definition": "To show that something is true."
+  },
+  "mocks": {
+    "pos": "verb",
+    "definition": "Laughs at or makes fun of."
+  },
+  "boats": {
+    "pos": "plural noun",
+    "definition": "Small vessels for traveling on water. Here they are light, fast boats made of papyrus reeds."
+  },
+  "ditch": {
+    "pos": "noun",
+    "definition": "A long, narrow hole or pit dug in the ground."
+  },
+  "smile": {
+    "pos": "verb",
+    "definition": "To show favor or approval toward something."
+  },
+  "wider": {
+    "pos": "adjective",
+    "definition": "Broader; greater from side to side."
+  },
+  "wraps": {
+    "pos": "verb",
+    "definition": "Winds or folds cloth around something."
+  },
+  "pours": {
+    "pos": "verb",
+    "definition": "Makes something flow out in large amounts. Here God pours out contempt, meaning he brings shame on princes."
+  },
+  "moths": {
+    "pos": "plural noun",
+    "definition": "Small flying insects whose young eat holes in cloth."
+  },
+  "stump": {
+    "pos": "noun",
+    "definition": "The part of a tree trunk left in the ground after the tree is cut down."
+  },
+  "stops": {
+    "pos": "verb",
+    "definition": "Comes to an end; ceases."
+  },
+  "dries": {
+    "pos": "verb",
+    "definition": "Becomes dry; loses all its water."
+  },
+  "track": {
+    "pos": "noun",
+    "definition": "A record kept of something. Here “keep track of” means to keep a careful count of."
+  },
+  "feels": {
+    "pos": "verb",
+    "definition": "Senses or experiences something, such as pain."
+  },
+  "limit": {
+    "pos": "verb",
+    "definition": "To keep within set bounds. Here it means to claim that only oneself has wisdom."
+  },
+  "flash": {
+    "pos": "verb",
+    "definition": "To shine suddenly and brightly. Here flashing eyes show anger or pride."
+  },
+  "waits": {
+    "pos": "verb",
+    "definition": "Stays ready for something to happen. Here the sword is pictured as waiting for him."
+  },
+  "gaped": {
+    "pos": "verb (past participle)",
+    "definition": "Opened the mouth wide, here to mock or threaten."
+  },
+  "scoff": {
+    "pos": "verb",
+    "definition": "To laugh at or speak of someone with scorn."
+  },
+  "spark": {
+    "pos": "noun",
+    "definition": "A tiny glowing bit of fire."
+  },
+  "noose": {
+    "pos": "noun",
+    "definition": "A loop of rope that tightens when pulled, used as a trap."
+  },
+  "erred": {
+    "pos": "verb (past participle)",
+    "definition": "Done wrong; made a mistake."
+  },
+  "fails": {
+    "pos": "verb",
+    "definition": "Grows weak; gives out."
+  },
+  "lasts": {
+    "pos": "verb",
+    "definition": "Goes on; continues for a time."
+  },
+  "feces": {
+    "pos": "noun",
+    "definition": "Solid waste from the body; dung.",
+    "check": true
+  },
+  "pulls": {
+    "pos": "verb",
+    "definition": "Draws something out or toward oneself with force."
+  },
+  "chaff": {
+    "pos": "noun",
+    "definition": "The dry, light husks removed from grain at threshing, which the wind blows away."
+  },
+  "storm": {
+    "pos": "noun",
+    "definition": "Strong wind, often with rain, thunder or lightning."
+  },
+  "vault": {
+    "pos": "noun",
+    "definition": "An arched roof or dome. Here “the vault of heaven” is the sky pictured as a dome over the earth."
+  },
+  "scorn": {
+    "pos": "noun",
+    "definition": "A feeling that someone is worthless and deserves no respect. Here “laughs you to scorn” means mocks you."
+  },
+  "gloom": {
+    "pos": "noun",
+    "definition": "Deep darkness; also deep sadness."
+  },
+  "groan": {
+    "pos": "verb",
+    "definition": "To make a deep, low sound of pain or sorrow."
+  },
+  "drags": {
+    "pos": "verb",
+    "definition": "Pulls someone or something along by force."
+  },
+  "hangs": {
+    "pos": "verb",
+    "definition": "Holds something up from above. Here God holds the earth in place over nothing."
+  },
+  "claps": {
+    "pos": "verb",
+    "definition": "Strikes the palms of the hands together. Here it is a sign of mocking."
+  },
+  "coral": {
+    "pos": "noun",
+    "definition": "A hard, often red or pink material formed in the sea by tiny animals, valued as a precious stone."
+  },
+  "terms": {
+    "pos": "plural noun",
+    "definition": "The conditions or requirements of an agreement."
+  },
+  "rumor": {
+    "pos": "noun",
+    "definition": "A report passed from person to person, which may or may not be true."
+  },
+  "cream": {
+    "pos": "noun",
+    "definition": "The thick, rich part of milk. Here it is a picture of great plenty."
+  },
+  "tuned": {
+    "pos": "verb (past participle)",
+    "definition": "Set so that a musical instrument plays the right notes. Here the harp plays only songs of mourning."
+  },
+  "grind": {
+    "pos": "verb",
+    "definition": "To crush grain into flour, as between two millstones.",
+    "check": true
+  },
+  "shone": {
+    "pos": "verb (past tense)",
+    "definition": "Gave off bright light."
+  },
+  "weeds": {
+    "pos": "plural noun",
+    "definition": "Useless plants that grow where they are not wanted."
+  },
+  "trial": {
+    "pos": "noun",
+    "definition": "A careful hearing of a case before a judge to decide whether someone is guilty."
+  },
+  "litte": {
+    "pos": "adjective",
+    "definition": "Small in amount. Here “even a little notice” means even the smallest attention."
+  },
+  "vapor": {
+    "pos": "noun",
+    "definition": "Mist or moisture in the air, such as fog or steam."
+  },
+  "warns": {
+    "pos": "verb",
+    "definition": "Tells ahead of time about coming danger."
+  },
+  "roars": {
+    "pos": "verb",
+    "definition": "Makes a loud, deep sound, like thunder or a lion."
+  },
+  "minds": {
+    "pos": "plural noun",
+    "definition": "The parts of people that think, understand and remember."
+  },
+  "folds": {
+    "pos": "plural noun",
+    "definition": "The bends and creases in a piece of cloth."
+  },
+  "guide": {
+    "pos": "verb",
+    "definition": "To lead or show the way. Here “the Bear” is a group of stars in the sky."
+  },
+  "mists": {
+    "pos": "plural noun",
+    "definition": "Thin clouds of tiny water drops in the air."
+  },
+  "clump": {
+    "pos": "verb",
+    "definition": "To stick together in a lump or mass."
+  },
+  "roams": {
+    "pos": "verb",
+    "definition": "Wanders freely over a wide area."
+  },
+  "deals": {
+    "pos": "verb",
+    "definition": "Acts toward or treats someone in a certain way."
+  },
+  "flank": {
+    "pos": "noun",
+    "definition": "The side of an animal’s body between the ribs and the hip."
+  },
+  "soars": {
+    "pos": "verb",
+    "definition": "Flies high in the air, often gliding on the wind."
+  },
+  "peaks": {
+    "pos": "plural noun",
+    "definition": "The pointed tops of mountains or cliffs."
+  },
+  "tubes": {
+    "pos": "plural noun",
+    "definition": "Long, hollow pipes."
+  },
+  "lotus": {
+    "pos": "noun",
+    "definition": "A plant with broad leaves and large flowers that grows in or near water."
+  },
+  "surge": {
+    "pos": "verb",
+    "definition": "To rise and rush forward with force, like a flood or wave."
+  },
+  "pleas": {
+    "pos": "plural noun",
+    "definition": "Earnest requests; begging for help or mercy."
+  },
+  "tight": {
+    "pos": "adjective",
+    "definition": "Pressed or fitted closely together, with no gaps."
+  },
+  "fires": {
+    "pos": "plural noun",
+    "definition": "Burning flames."
+  },
+  "clubs": {
+    "pos": "plural noun",
+    "definition": "Heavy sticks used as weapons."
+  },
+  "trail": {
+    "pos": "noun",
+    "definition": "A mark or path left behind by something that has moved along."
+  },
+  "naive": {
+    "pos": "adjective",
+    "definition": "Lacking experience and easily misled. Here “the naive” means simple, defenseless people."
+  },
+  "purse": {
+    "pos": "noun",
+    "definition": "A small bag for carrying money. Here sharing “one purse” means sharing everything they steal."
+  },
+  "sinks": {
+    "pos": "verb",
+    "definition": "Goes down slowly, as into water or mud."
+  },
+  "navel": {
+    "pos": "noun",
+    "definition": "The small hollow in the middle of the belly. Here it stands for the whole body."
+  },
+  "abode": {
+    "pos": "noun",
+    "definition": "A home; the place where someone lives."
+  },
+  "avoid": {
+    "pos": "verb",
+    "definition": "To keep away from someone or something."
+  },
+  "grace": {
+    "pos": "noun",
+    "definition": "A pleasing, gracious quality. Here it means the king’s words are kind and attractive."
+  },
+  "winks": {
+    "pos": "verb",
+    "definition": "Quickly closes and opens one eye, often as a secret signal."
+  },
+  "pupil": {
+    "pos": "noun",
+    "definition": "The dark center of the eye. Here it pictures something guarded with great care."
+  },
+  "sense": {
+    "pos": "noun",
+    "definition": "Good judgment; the ability to think and act wisely."
+  },
+  "stirs": {
+    "pos": "verb",
+    "definition": "Moves or disturbs something so it becomes rough or active."
+  },
+  "blink": {
+    "pos": "verb",
+    "definition": "To shut and open the eyes quickly. Here “until I blink” means for only a moment."
+  },
+  "envoy": {
+    "pos": "noun",
+    "definition": "A messenger sent to carry an official message."
+  },
+  "decay": {
+    "pos": "verb",
+    "definition": "To rot and break down slowly after death."
+  },
+  "feeds": {
+    "pos": "verb",
+    "definition": "Eats; takes in as food. Here fools are pictured as filling themselves with foolishness."
+  },
+  "hedge": {
+    "pos": "noun",
+    "definition": "A row of bushes growing close together. Here a thorn hedge pictures a path full of difficulties."
+  },
+  "thorn": {
+    "pos": "noun",
+    "definition": "A sharp, pointed part on a plant’s stem. Here it means thorn branches burned as fuel under a cooking pot."
+  },
+  "gains": {
+    "pos": "verb",
+    "definition": "Gets or obtains something, especially money."
+  },
+  "scale": {
+    "pos": "noun",
+    "definition": "A device for weighing things, often with two pans that balance each other."
+  },
+  "tests": {
+    "pos": "verb",
+    "definition": "Examines closely to find out what something is truly like."
+  },
+  "lends": {
+    "pos": "verb",
+    "definition": "Gives something, such as money, for a time, expecting it to be paid back."
+  },
+  "train": {
+    "pos": "verb",
+    "definition": "To teach and guide someone so that they learn how to live or act."
+  },
+  "loans": {
+    "pos": "plural noun",
+    "definition": "Money or goods lent that must be paid back. Here those who “pledge for loans” promise to pay someone else’s debt."
+  },
+  "depth": {
+    "pos": "noun",
+    "definition": "How deep something is; the distance downward."
+  },
+  "dross": {
+    "pos": "noun",
+    "definition": "The waste material skimmed off when metal is melted to make it pure."
+  },
+  "sings": {
+    "pos": "verb",
+    "definition": "Makes music with the voice."
+  },
+  "hires": {
+    "pos": "verb",
+    "definition": "Pays someone to do work."
+  },
+  "grabs": {
+    "pos": "verb",
+    "definition": "Takes hold of something quickly and roughly."
+  },
+  "rolls": {
+    "pos": "verb",
+    "definition": "Moves something by turning it over and over."
+  },
+  "pound": {
+    "pos": "verb",
+    "definition": "To beat or crush something by hitting it again and again."
+  },
+  "filth": {
+    "pos": "noun",
+    "definition": "Dirt; something very unclean. Here it pictures sin."
+  },
+  "wipes": {
+    "pos": "verb",
+    "definition": "Cleans or dries something by rubbing it, as with a cloth."
+  },
+  "girds": {
+    "pos": "verb",
+    "definition": "Ties a belt around the waist to get ready for hard work. Here it means she makes herself ready with strength."
+  },
+  "charm": {
+    "pos": "noun",
+    "definition": "The quality of being pleasing or attractive to others."
+  },
+  "toils": {
+    "pos": "plural noun",
+    "definition": "Hard labor and troubles."
+  },
+  "study": {
+    "pos": "verb",
+    "definition": "To give careful attention to learning about something."
+  },
+  "parks": {
+    "pos": "plural noun",
+    "definition": "Large gardens with trees, such as orchards."
+  },
+  "event": {
+    "pos": "noun",
+    "definition": "Something that happens. Here it means the same end comes to everyone."
+  },
+  "fists": {
+    "pos": "plural noun",
+    "definition": "Hands with the fingers closed tightly. Here “a fullness of both fists” means two full handfuls."
+  },
+  "hasty": {
+    "pos": "adjective",
+    "definition": "Too quick; acting or speaking without careful thought."
+  },
+  "crave": {
+    "pos": "verb",
+    "definition": "To want something very much."
+  },
+  "rests": {
+    "pos": "verb",
+    "definition": "Stays or remains in a place. Here anger is pictured as living in the heart of fools."
+  },
+  "ramps": {
+    "pos": "plural noun",
+    "definition": "Sloping piles of earth built up against a city wall so attackers can reach the top."
+  },
+  "fades": {
+    "pos": "verb",
+    "definition": "Grows weaker little by little."
+  },
+  "rocky": {
+    "pos": "adjective",
+    "definition": "Full of rocks; stony."
+  },
+  "moles": {
+    "pos": "plural noun",
+    "definition": "Small animals that dig tunnels and live underground."
+  },
+  "ankle": {
+    "pos": "noun",
+    "definition": "The joint between the foot and the leg. Here “ankle jewelry” means rings or bands worn around the ankles."
+  },
+  "veils": {
+    "pos": "plural noun",
+    "definition": "Pieces of cloth worn to cover the head or face."
+  },
+  "boxes": {
+    "pos": "plural noun",
+    "definition": "Small containers with lids. Here “perfume boxes” are small cases or bottles for perfume."
+  },
+  "lucky": {
+    "pos": "adjective",
+    "definition": "Believed to bring good fortune. Here “lucky charms” are small objects worn to try to bring good luck or keep away harm."
+  },
+  "elite": {
+    "pos": "noun",
+    "definition": "The most important or powerful people in a group."
+  },
+  "growl": {
+    "pos": "verb",
+    "definition": "To make a low, angry sound in the throat, as a dog does."
+  },
+  "crash": {
+    "pos": "verb",
+    "definition": "To strike with great force and noise, as waves do."
+  },
+  "faith": {
+    "pos": "noun",
+    "definition": "Trust and belief, especially in God. Here “remain firm in faith” means to keep trusting God."
+  },
+  "issue": {
+    "pos": "verb",
+    "definition": "To give out officially, as an order or command."
+  },
+  "chirp": {
+    "pos": "verb",
+    "definition": "To make short, high sounds like a small bird. Here it describes the whispering sounds of people who claim to speak with the dead."
+  },
+  "enact": {
+    "pos": "verb",
+    "definition": "To make something into a law."
+  },
+  "swoop": {
+    "pos": "verb",
+    "definition": "To come down suddenly and swiftly, like a bird attacking its prey."
+  },
+  "melts": {
+    "pos": "verb",
+    "definition": "Turns from solid to liquid as it gets warm. Here it pictures losing all courage."
+  },
+  "raped": {
+    "pos": "verb (past participle)",
+    "definition": "Forced into sexual acts by violence.",
+    "check": true
+  },
+  "eager": {
+    "pos": "adjective",
+    "definition": "Wanting something very much and ready to act."
+  },
+  "adder": {
+    "pos": "noun",
+    "definition": "A kind of poisonous snake."
+  },
+  "wails": {
+    "pos": "verb",
+    "definition": "Cries out loudly in grief."
+  },
+  "sighs": {
+    "pos": "verb",
+    "definition": "Breathes out deeply in sadness. Here the heart is pictured as mourning like the sad sound of a harp."
+  },
+  "wears": {
+    "pos": "verb",
+    "definition": "Has clothing or other items on the body."
+  },
+  "reaps": {
+    "pos": "verb",
+    "definition": "Cuts and gathers grain at harvest time."
+  },
+  "blown": {
+    "pos": "verb (past participle)",
+    "definition": "Made to sound by breathing into it, as with a trumpet."
+  },
+  "flags": {
+    "pos": "plural noun",
+    "definition": "Pieces of cloth with colors or designs, used as signs. Here “battle flags” are the banners of an enemy army."
+  },
+  "alert": {
+    "pos": "adjective",
+    "definition": "Watchful and ready to notice anything."
+  },
+  "giver": {
+    "pos": "noun",
+    "definition": "One who gives. Here Tyre is called “the giver of crowns,” a city so rich and powerful it could make rulers."
+  },
+  "plows": {
+    "pos": "verb",
+    "definition": "Breaks up and turns over soil to get it ready for planting."
+  },
+  "chaos": {
+    "pos": "noun",
+    "definition": "Complete disorder, confusion and emptiness."
+  },
+  "isles": {
+    "pos": "plural noun",
+    "definition": "Islands or coastlands. Here “the isles of the sea” means faraway lands across the sea."
+  },
+  "wines": {
+    "pos": "plural noun",
+    "definition": "Drinks made from fermented grape juice. Here “choice wines” means the very best."
+  },
+  "meats": {
+    "pos": "plural noun",
+    "definition": "Kinds of animal flesh eaten as food. Here “tender meats” means rich, fine food."
+  },
+  "nears": {
+    "pos": "verb",
+    "definition": "Comes close to."
+  },
+  "chalk": {
+    "pos": "noun",
+    "definition": "A soft, white stone that crumbles easily into powder."
+  },
+  "gulps": {
+    "pos": "verb",
+    "definition": "Swallows quickly and eagerly."
+  },
+  "rouse": {
+    "pos": "verb",
+    "definition": "To wake up or stir to action."
+  },
+  "cumin": {
+    "pos": "noun",
+    "definition": "A small plant whose seeds are used as a spice."
+  },
+  "horde": {
+    "pos": "noun",
+    "definition": "A very large crowd or army."
+  },
+  "backs": {
+    "pos": "plural noun",
+    "definition": "The rear parts of the body, from the neck to the hips."
+  },
+  "humps": {
+    "pos": "plural noun",
+    "definition": "Rounded lumps on a camel’s back."
+  },
+  "bulge": {
+    "pos": "noun",
+    "definition": "A part that swells or bends outward. Here it is a sign that a wall is about to fall."
+  },
+  "shard": {
+    "pos": "noun",
+    "definition": "A broken piece of a clay pot or of glass, often with sharp edges."
+  },
+  "scoop": {
+    "pos": "verb",
+    "definition": "To lift up and carry something, such as water, with a cupped hand or a small container."
+  },
+  "dense": {
+    "pos": "adjective",
+    "definition": "Thick and closely packed, so that it is hard to see through."
+  },
+  "sieve": {
+    "pos": "noun",
+    "definition": "A tool with many small holes, used to separate fine bits from larger pieces. Here it pictures God shaking and judging the nations."
+  },
+  "creep": {
+    "pos": "verb",
+    "definition": "To move slowly and quietly, keeping low, often out of fear."
+  },
+  "hails": {
+    "pos": "verb",
+    "definition": "Falls as hail, which is hard balls of ice that drop from storm clouds."
+  },
+  "nests": {
+    "pos": "plural noun",
+    "definition": "Homes that birds build from twigs, grass, or mud, where they lay eggs and raise their young."
+  },
+  "hatch": {
+    "pos": "verb",
+    "definition": "To keep eggs warm until the young birds break out of them."
+  },
+  "hawks": {
+    "pos": "plural noun",
+    "definition": "Hunting birds with sharp eyes, hooked beaks, and strong claws."
+  },
+  "urine": {
+    "pos": "noun",
+    "definition": "The liquid waste that passes out of the body. Here it is part of a crude threat that a siege would leave people nothing to eat or drink.",
+    "check": true
+  },
+  "rough": {
+    "pos": "adjective",
+    "definition": "Uneven and bumpy; not smooth or flat."
+  },
+  "wilts": {
+    "pos": "verb",
+    "definition": "Becomes limp and droops, as a plant does when it dries out."
+  },
+  "speck": {
+    "pos": "noun",
+    "definition": "A tiny spot or bit of something, like a grain of dust. Here it shows how small the nations are compared to God."
+  },
+  "liken": {
+    "pos": "verb",
+    "definition": "To compare one thing to another; to say that it is like something else."
+  },
+  "tired": {
+    "pos": "adjective",
+    "definition": "Weary and weak; needing rest."
+  },
+  "anvil": {
+    "pos": "noun",
+    "definition": "A heavy iron block on which a metalworker hammers and shapes hot metal."
+  },
+  "edged": {
+    "pos": "adjective",
+    "definition": "Having a sharp cutting side. A “two-edged” sword is sharp on both sides."
+  },
+  "pines": {
+    "pos": "plural noun",
+    "definition": "Evergreen trees with needle-shaped leaves and cones."
+  },
+  "dimly": {
+    "pos": "adverb",
+    "definition": "Weakly, giving only a faint light."
+  },
+  "blots": {
+    "pos": "verb",
+    "definition": "Wipes away or erases. Here “blots out” means God completely removes his people’s offenses."
+  },
+  "cower": {
+    "pos": "verb",
+    "definition": "To crouch down or shrink back in fear."
+  },
+  "smith": {
+    "pos": "noun",
+    "definition": "A worker who makes things out of metal by heating it and hammering it into shape."
+  },
+  "wanes": {
+    "pos": "verb",
+    "definition": "Grows weaker or smaller little by little."
+  },
+  "warms": {
+    "pos": "verb",
+    "definition": "Makes someone or something warm. Here a man heats himself by a fire."
+  },
+  "bakes": {
+    "pos": "verb",
+    "definition": "Cooks food, such as bread, with dry heat in an oven or over hot coals."
+  },
+  "title": {
+    "pos": "noun",
+    "definition": "A name or word given to a person to show rank or honor."
+  },
+  "chart": {
+    "pos": "verb",
+    "definition": "To map or keep a record of something. Here it describes people who study the sky and stars to try to tell the future."
+  },
+  "sperm": {
+    "pos": "noun",
+    "definition": "The seed from a man that can produce a child. Here “from the sperm of Judah” means being descended from Judah.",
+    "check": true
+  },
+  "defer": {
+    "pos": "verb",
+    "definition": "To put off until later; to delay."
+  },
+  "wakes": {
+    "pos": "verb",
+    "definition": "Stops sleeping; becomes awake."
+  },
+  "obeys": {
+    "pos": "verb",
+    "definition": "Does what someone says or commands."
+  },
+  "abuse": {
+    "pos": "noun",
+    "definition": "Harsh, insulting words or cruel treatment."
+  },
+  "dregs": {
+    "pos": "plural noun",
+    "definition": "The bitter bits that sink to the bottom of a cup of wine. Here drinking “down to the dregs” means suffering God’s anger completely."
+  },
+  "bared": {
+    "pos": "verb (past participle)",
+    "definition": "Uncovered so that it can be seen. Here it pictures Yahweh getting ready to act with power where everyone can see."
+  },
+  "brier": {
+    "pos": "noun",
+    "definition": "A prickly, thorny bush or plant."
+  },
+  "churn": {
+    "pos": "verb",
+    "definition": "To stir or toss about roughly."
+  },
+  "doves": {
+    "pos": "plural noun",
+    "definition": "Gentle birds similar to pigeons."
+  },
+  "pause": {
+    "pos": "verb",
+    "definition": "To stop for a short time."
+  },
+  "tiles": {
+    "pos": "plural noun",
+    "definition": "Flat, thin pieces of baked clay, used for floors, roofs, or walls."
+  },
+  "stain": {
+    "pos": "noun",
+    "definition": "A mark or spot that is hard to remove. Here it means their guilt cannot be washed away."
+  },
+  "adorn": {
+    "pos": "verb",
+    "definition": "To decorate; to make more beautiful by adding something."
+  },
+  "paint": {
+    "pos": "noun",
+    "definition": "Colored makeup. Here it is makeup put around the eyes to make them look bigger."
+  },
+  "oaths": {
+    "pos": "plural noun",
+    "definition": "Serious promises, often made by calling on God or a god as a witness."
+  },
+  "blush": {
+    "pos": "verb",
+    "definition": "To have the face turn red from shame or embarrassment."
+  },
+  "oases": {
+    "pos": "plural noun",
+    "definition": "Green places in a desert or dry land where there is water and plants can grow."
+  },
+  "color": {
+    "pos": "noun",
+    "definition": "The shade something has, such as red, brown, or black. Here it is the color of a person’s skin."
+  },
+  "shock": {
+    "pos": "noun",
+    "definition": "A sudden feeling of fear or alarm."
+  },
+  "plots": {
+    "pos": "plural noun",
+    "definition": "Secret plans, usually to do something harmful or wrong."
+  },
+  "entry": {
+    "pos": "noun",
+    "definition": "A way in; an entrance. Here it is a special entrance the king used to go to the temple."
+  },
+  "madly": {
+    "pos": "adverb",
+    "definition": "Wildly and without control, as if out of one’s mind."
+  },
+  "whirl": {
+    "pos": "verb",
+    "definition": "To spin or swirl around quickly, as a storm wind does."
+  },
+  "waver": {
+    "pos": "verb",
+    "definition": "To go back and forth, unable to decide or stay loyal."
+  },
+  "fixes": {
+    "pos": "verb",
+    "definition": "Sets firmly in place. Here it means God appoints the moon and stars to shine at night."
+  },
+  "roofs": {
+    "pos": "plural noun",
+    "definition": "The coverings on top of buildings. In Bible times roofs were often flat, and people could go up on them."
+  },
+  "forms": {
+    "pos": "verb",
+    "definition": "Shapes or makes something."
+  },
+  "freed": {
+    "pos": "verb (past participle)",
+    "definition": "Set free; released from something that held or burdened them."
+  },
+  "tract": {
+    "pos": "noun",
+    "definition": "An area or piece of land."
+  },
+  "muddy": {
+    "pos": "adjective",
+    "definition": "Full of or covered with mud, which is soft, wet dirt."
+  },
+  "reply": {
+    "pos": "noun",
+    "definition": "An answer."
+  },
+  "neigh": {
+    "pos": "verb",
+    "definition": "To make the high, loud sound a horse makes."
+  },
+  "bends": {
+    "pos": "verb",
+    "definition": "Curves something. To bend a bow is to pull it into a curve to string it or to shoot an arrow."
+  },
+  "kamai": {
+    "pos": "name",
+    "definition": "Part of Leb Kamai, a code name for Chaldea, the land of the Babylonians. In Hebrew it can also mean “heart of those who rise against me.”",
+    "note": "“Kamai” is part of the name Leb Kamai.",
+    "check": true
+  },
+  "teams": {
+    "pos": "plural noun",
+    "definition": "Pairs or groups of animals, such as oxen, that work together pulling a plow or cart."
+  },
+  "foods": {
+    "pos": "plural noun",
+    "definition": "Things that people eat."
+  },
+  "greed": {
+    "pos": "noun",
+    "definition": "A strong, selfish desire for more than one needs."
+  },
+  "timid": {
+    "pos": "adjective",
+    "definition": "Easily frightened; lacking courage."
+  },
+  "sages": {
+    "pos": "plural noun",
+    "definition": "Wise men; people respected for their wisdom and learning."
+  },
+  "weeps": {
+    "pos": "verb",
+    "definition": "Cries with tears."
+  },
+  "skirt": {
+    "pos": "noun",
+    "definition": "The lower part of a dress or robe, hanging from the waist. Here uncleanness on it pictures Jerusalem’s shame as something others can see.",
+    "check": true
+  },
+  "posed": {
+    "pos": "verb (past participle)",
+    "definition": "Placed or held in a set position, ready to act. Here God’s right hand is ready to strike like an enemy’s."
+  },
+  "canal": {
+    "pos": "name",
+    "definition": "The Kebar Canal, a waterway in the land of the Chaldeans where Ezekiel lived among the Jewish captives. A canal is a channel dug to carry water.",
+    "note": "“Canal” is part of the name Kebar Canal."
+  },
+  "amber": {
+    "pos": "noun",
+    "definition": "A glowing yellow-orange color, like that of the hardened tree sap of the same name."
+  },
+  "rainy": {
+    "pos": "adjective",
+    "definition": "Having a lot of rain."
+  },
+  "brows": {
+    "pos": "plural noun",
+    "definition": "Foreheads. Here hard brows picture stubborn people who refuse to listen."
+  },
+  "forts": {
+    "pos": "plural noun",
+    "definition": "Strong towers or walls for soldiers. Here they are built around a city to attack it."
+  },
+  "stomp": {
+    "pos": "verb",
+    "definition": "To bring the foot down hard and loudly."
+  },
+  "woken": {
+    "pos": "verb (past participle)",
+    "definition": "Become awake after sleeping. Here it pictures the end as if it had risen up and was ready to act."
+  },
+  "noses": {
+    "pos": "plural noun",
+    "definition": "The parts of the face used for breathing and smelling."
+  },
+  "jewel": {
+    "pos": "noun",
+    "definition": "A precious stone or a piece of jewelry, such as a bead on a necklace."
+  },
+  "blunt": {
+    "pos": "adjective",
+    "definition": "Dull; not sharp. The proverb pictures children’s teeth feeling dull from sour grapes their fathers ate, meaning children suffer for what their parents did."
+  },
+  "sheds": {
+    "pos": "verb",
+    "definition": "Lets flow or pours out. To “shed blood” means to kill someone.",
+    "check": true
+  },
+  "purge": {
+    "pos": "verb",
+    "definition": "To remove completely in order to make something clean or pure."
+  },
+  "decks": {
+    "pos": "plural noun",
+    "definition": "The floors of a ship."
+  },
+  "sails": {
+    "pos": "plural noun",
+    "definition": "Large sheets of cloth on a ship that catch the wind to move it along."
+  },
+  "seams": {
+    "pos": "plural noun",
+    "definition": "The lines where two pieces, such as the boards of a ship, are joined. Filling them keeps water out."
+  },
+  "wares": {
+    "pos": "plural noun",
+    "definition": "Goods that are for sale."
+  },
+  "ebony": {
+    "pos": "noun",
+    "definition": "A very hard, dark black wood, valued for making fine things."
+  },
+  "laden": {
+    "pos": "adjective",
+    "definition": "Heavily loaded; carrying a large amount."
+  },
+  "cargo": {
+    "pos": "noun",
+    "definition": "Goods carried by a ship or other vehicle."
+  },
+  "model": {
+    "pos": "noun",
+    "definition": "A small copy or drawing that shows what something looks like, so that it can be built."
+  },
+  "lurks": {
+    "pos": "verb",
+    "definition": "Hides and waits, ready to attack."
+  },
+  "trunk": {
+    "pos": "noun",
+    "definition": "The thick main stem of a tree. Here it is what remains after the tree is cut down."
+  },
+  "ocean": {
+    "pos": "noun",
+    "definition": "The great body of salt water that covers much of the earth. “Ocean depths” are its deepest parts."
+  },
+  "swing": {
+    "pos": "verb",
+    "definition": "To move something, such as a sword, back and forth or in a wide curve."
+  },
+  "gored": {
+    "pos": "verb (past participle)",
+    "definition": "Wounded by stabbing with horns."
+  },
+  "newly": {
+    "pos": "adverb",
+    "definition": "Recently; only a short time ago."
+  },
+  "hamon": {
+    "pos": "name",
+    "definition": "Part of Baal Hamon, the place where King Solomon had a vineyard that he gave to others to take care of.",
+    "note": "“Hamon” is part of the name Baal Hamon."
+  },
+  "halls": {
+    "pos": "plural noun",
+    "definition": "Large rooms or long passages in a building. Here they are rooms in the temple buildings Ezekiel saw in a vision."
+  },
+  "story": {
+    "pos": "noun",
+    "definition": "One level or floor of a building."
+  },
+  "mirth": {
+    "pos": "noun",
+    "definition": "Joy and laughter; cheerful celebration."
+  },
+  "raids": {
+    "pos": "verb",
+    "definition": "Makes sudden attacks to steal or destroy."
+  },
+  "eased": {
+    "pos": "verb (past tense)",
+    "definition": "Made something lighter or less painful. Here God is pictured as a kind farmer loosening the yoke on his animals."
+  },
+  "fangs": {
+    "pos": "plural noun",
+    "definition": "Long, sharp teeth that a wild animal uses for biting and tearing."
+  },
+  "plumb": {
+    "pos": "noun",
+    "definition": "A weight hung on a string. A “plumb line” shows whether a wall is straight; here it pictures God measuring Jerusalem for judgment."
+  },
+  "cheat": {
+    "pos": "verb",
+    "definition": "To act dishonestly to get something, such as more money."
+  },
+  "maybe": {
+    "pos": "adverb",
+    "definition": "Perhaps; possibly."
+  },
+  "rowed": {
+    "pos": "verb (past tense)",
+    "definition": "Moved a boat by pulling oars through the water."
+  },
+  "steep": {
+    "pos": "adjective",
+    "definition": "Rising or falling sharply; almost straight up and down."
+  },
+  "grips": {
+    "pos": "verb",
+    "definition": "Takes hold of tightly and does not let go."
+  },
+  "gloat": {
+    "pos": "verb",
+    "definition": "To be glad in a proud, mean way about someone else’s trouble."
+  },
+  "state": {
+    "pos": "verb",
+    "definition": "To say clearly. To “state your case” is to explain your side, as in a court."
+  },
+  "molds": {
+    "pos": "plural noun",
+    "definition": "Hollow forms used to give something its shape. Here they are frames used to shape bricks."
+  },
+  "tarry": {
+    "pos": "verb",
+    "definition": "To delay or be slow; to wait longer than expected."
+  },
+  "abide": {
+    "pos": "verb",
+    "definition": "To stay or remain."
+  },
+  "gleam": {
+    "pos": "noun",
+    "definition": "A flash or shine of light."
+  },
+  "earns": {
+    "pos": "verb",
+    "definition": "Gets as payment for work."
+  },
+  "brown": {
+    "pos": "adjective",
+    "definition": "Having the dark color of earth or wood. “Reddish-brown” is a brown with some red in it."
+  },
+  "poker": {
+    "pos": "noun",
+    "definition": "A stick used to stir a fire. Here it is a burning stick snatched out of the fire, a picture of someone rescued just in time."
+  },
+  "pipes": {
+    "pos": "plural noun",
+    "definition": "Musical instruments played by blowing air through a tube."
+  },
+  "hopes": {
+    "pos": "verb",
+    "definition": "Trusts and waits with confidence. Here it is used of someone who trusts in God."
+  },
+  "snort": {
+    "pos": "verb",
+    "definition": "To make a rough noise by forcing air through the nose, showing scorn or disgust."
+  },
+  "godly": {
+    "pos": "adjective",
+    "definition": "Faithful to God; living in a way that honors him."
+  },
+  "salty": {
+    "pos": "adjective",
+    "definition": "Tasting of salt."
+  },
+  "leper": {
+    "pos": "noun",
+    "definition": "A person with leprosy, a word used in the Bible for several serious skin diseases."
+  },
+  "souls": {
+    "pos": "plural noun",
+    "definition": "The inner lives of people, including their thoughts, feelings, and will; also whole persons."
+  },
+  "beach": {
+    "pos": "noun",
+    "definition": "The sandy or rocky shore along a sea or lake."
+  },
+  "choke": {
+    "pos": "verb",
+    "definition": "To squeeze or crowd something so that it cannot breathe or grow. Here worries and riches crowd out the word so it bears no fruit."
+  },
+  "ghost": {
+    "pos": "noun",
+    "definition": "A spirit that people believe they can see, often thought to be of someone who has died."
+  },
+  "taxes": {
+    "pos": "plural noun",
+    "definition": "Money that rulers require people to pay."
+  },
+  "tolls": {
+    "pos": "plural noun",
+    "definition": "Fees that people must pay, such as for using a road or bringing goods into an area."
+  },
+  "seats": {
+    "pos": "plural noun",
+    "definition": "Things to sit on, such as chairs or benches."
+  },
+  "crows": {
+    "pos": "verb",
+    "definition": "Makes the loud cry of a rooster, usually early in the morning."
+  },
+  "amaze": {
+    "pos": "verb",
+    "definition": "To surprise greatly; to fill with wonder."
+  },
+  "stoop": {
+    "pos": "verb",
+    "definition": "To bend the body forward and down."
+  },
+  "untie": {
+    "pos": "verb",
+    "definition": "To loosen a knot or a strap."
+  },
+  "stern": {
+    "pos": "noun",
+    "definition": "The back end of a boat or ship."
+  },
+  "foams": {
+    "pos": "verb",
+    "definition": "Forms bubbly froth. Here froth comes out of the boy’s mouth when the spirit throws him down.",
+    "check": true
+  },
+  "rigid": {
+    "pos": "adjective",
+    "definition": "Stiff and unable to bend or move."
+  },
+  "mites": {
+    "pos": "plural noun",
+    "definition": "Very small copper coins worth very little. Here two of them equaled a quadrans, a small Roman coin."
+  },
+  "slaps": {
+    "pos": "plural noun",
+    "definition": "Blows with an open hand."
+  },
+  "match": {
+    "pos": "verb",
+    "definition": "To be like something else or fit well with it."
+  },
+  "briar": {
+    "pos": "noun",
+    "definition": "A prickly, thorny bush."
+  },
+  "relax": {
+    "pos": "verb",
+    "definition": "To rest and stop working or worrying."
+  },
+  "ought": {
+    "pos": "verb",
+    "definition": "Used to say what is right or what should be done."
+  },
+  "lunch": {
+    "pos": "noun",
+    "definition": "A meal eaten around the middle of the day."
+  },
+  "lanes": {
+    "pos": "plural noun",
+    "definition": "Narrow streets or paths, such as between buildings."
+  },
+  "carob": {
+    "pos": "noun",
+    "definition": "A tree whose long, brown seed pods were used as food for animals and for very poor people."
+  },
+  "chasm": {
+    "pos": "noun",
+    "definition": "A very deep, wide gap or opening, such as in the ground."
+  },
+  "dared": {
+    "pos": "verb (past tense)",
+    "definition": "Were brave or bold enough to do something."
+  },
+  "lepta": {
+    "pos": "plural noun",
+    "definition": "Tiny copper coins of very little value. The word is plural; one coin is a lepton."
+  },
+  "wombs": {
+    "pos": "plural noun",
+    "definition": "The organs inside women where babies grow before birth.",
+    "check": true
+  },
+  "coins": {
+    "pos": "plural noun",
+    "definition": "Small, flat, round pieces of metal used as money."
+  },
+  "frees": {
+    "pos": "verb",
+    "definition": "Sets free; releases."
+  },
+  "hours": {
+    "pos": "plural noun",
+    "definition": "Periods of time. Here “night hours” means the time during the night."
+  },
+  "sakes": {
+    "pos": "plural noun",
+    "definition": "Used in “for their sakes” to mean for their good or benefit."
+  },
+  "litra": {
+    "pos": "noun",
+    "definition": "A Roman measure of weight, about 12 ounces or a third of a kilogram."
+  },
+  "towel": {
+    "pos": "noun",
+    "definition": "A piece of cloth used for drying. Here Jesus used it to dry his disciples’ feet after washing them."
+  },
+  "await": {
+    "pos": "verb",
+    "definition": "To wait for something that is expected to come."
+  },
+  "heals": {
+    "pos": "verb",
+    "definition": "Makes healthy or well again."
+  },
+  "sheet": {
+    "pos": "noun",
+    "definition": "A large piece of cloth."
+  },
+  "psalm": {
+    "pos": "noun",
+    "definition": "A sacred song or poem used in worship. The book of Psalms is a collection of them."
+  },
+  "hymns": {
+    "pos": "plural noun",
+    "definition": "Songs of praise to God."
+  },
+  "poets": {
+    "pos": "plural noun",
+    "definition": "People who write poems."
+  },
+  "peril": {
+    "pos": "noun",
+    "definition": "Serious danger; risk of harm or loss."
+  },
+  "clerk": {
+    "pos": "noun",
+    "definition": "An official who keeps records and handles business. Here the “town clerk” was an important leader in the city of Ephesus."
+  },
+  "board": {
+    "pos": "noun",
+    "definition": "Used in “on board” to mean on or onto a ship."
+  },
+  "local": {
+    "pos": "adjective",
+    "definition": "Belonging to a particular area or town. “Local governors” ruled smaller areas."
+  },
+  "pilot": {
+    "pos": "noun",
+    "definition": "The person who steers a ship."
+  },
+  "lusts": {
+    "pos": "plural noun",
+    "definition": "Strong, sinful desires.",
+    "check": true
+  },
+  "heirs": {
+    "pos": "plural noun",
+    "definition": "People who have the right to receive what belongs to someone else, such as a family inheritance. Here it means those who receive God’s promise."
+  },
+  "wills": {
+    "pos": "verb",
+    "definition": "Wants or decides to do something."
+  },
+  "graft": {
+    "pos": "verb",
+    "definition": "To join a cut branch onto another plant so it grows as part of it. Here it pictures people being joined again to God’s people."
+  },
+  "solid": {
+    "pos": "adjective",
+    "definition": "Firm, not liquid. “Solid food” is food that must be chewed, unlike milk."
+  },
+  "cases": {
+    "pos": "plural noun",
+    "definition": "Matters to be decided by a judge or court."
+  },
+  "puffs": {
+    "pos": "verb",
+    "definition": "Fills with air. “Puffs up” means makes someone proud."
+  },
+  "prize": {
+    "pos": "noun",
+    "definition": "A reward given to the winner of a contest."
+  },
+  "games": {
+    "pos": "plural noun",
+    "definition": "Sports contests, such as races, in which people compete."
+  },
+  "sober": {
+    "pos": "adjective",
+    "definition": "Clear-headed and serious; not drunk or confused. Here it means to come to one’s right mind."
+  },
+  "sting": {
+    "pos": "noun",
+    "definition": "A sharp, painful wound, like one from a bee or scorpion. Here it pictures the power death has to hurt."
+  },
+  "riots": {
+    "pos": "plural noun",
+    "definition": "Wild, violent disturbances by angry crowds."
+  },
+  "minus": {
+    "pos": "preposition",
+    "definition": "Less; with something taken away. “Forty lashes minus one” means thirty-nine lashes."
+  },
+  "brief": {
+    "pos": "noun",
+    "definition": "Used in “in brief” to mean in a few words."
+  },
+  "deity": {
+    "pos": "noun",
+    "definition": "Divine nature; being God."
+  },
+  "myths": {
+    "pos": "plural noun",
+    "definition": "Made-up stories, often about gods or heroes, that are not true."
+  },
+  "liars": {
+    "pos": "plural noun",
+    "definition": "People who tell lies."
+  },
+  "award": {
+    "pos": "verb",
+    "definition": "To give someone something as a reward or prize."
+  },
+  "unfit": {
+    "pos": "adjective",
+    "definition": "Not suitable or able; not good enough for something."
+  },
+  "drift": {
+    "pos": "verb",
+    "definition": "To be carried along slowly, as by water or wind, without meaning to. Here it means slowly turning away from what they heard."
+  },
+  "basic": {
+    "pos": "adjective",
+    "definition": "Simple and first; forming the starting point on which other things are built."
+  },
+  "based": {
+    "pos": "verb (past participle)",
+    "definition": "Used in “based on” to mean according to or depending on."
+  },
+  "lacks": {
+    "pos": "verb",
+    "definition": "Does not have; is without."
+  },
+  "gazed": {
+    "pos": "verb (past participle)",
+    "definition": "Looked steadily and carefully at something."
+  },
+  "tamed": {
+    "pos": "verb (past participle)",
+    "definition": "Made gentle and under control; no longer wild."
+  },
+  "hence": {
+    "pos": "adverb",
+    "definition": "From here; from this place or source. Here it means wars come from people’s own desires."
+  },
+  "paper": {
+    "pos": "noun",
+    "definition": "Thin material for writing on. In Bible times it was often made from the papyrus plant."
+  },
+  "reefs": {
+    "pos": "plural noun",
+    "definition": "Ridges of rock or coral just under the surface of the sea, where ships can be wrecked. Here they picture people who are a hidden danger to others."
+  },
+  "alpha": {
+    "pos": "noun",
+    "definition": "The first letter of the Greek alphabet. “The alpha and the omega” means the first and the last."
+  },
+  "omega": {
+    "pos": "noun",
+    "definition": "The last letter of the Greek alphabet. “The alpha and the omega” means the first and the last."
+  },
+  "salve": {
+    "pos": "noun",
+    "definition": "A healing cream or ointment rubbed on the body."
+  },
+  "glass": {
+    "pos": "noun",
+    "definition": "A hard, clear material that can be seen through."
+  },
+  "seals": {
+    "pos": "plural noun",
+    "definition": "Pieces of wax or clay pressed with a mark to close something, such as a scroll. It cannot be opened without breaking them."
+  },
+  "robed": {
+    "pos": "verb (past participle)",
+    "definition": "Dressed in a long, loose garment. Here it pictures Yahweh clothed with majesty like a king."
+  },
+  "wiill": {
+    "pos": "verb",
+    "definition": "Used before another verb to show that something is going to happen in the future."
+  },
+  "major": {
+    "pos": "adjective",
+    "definition": "Great in size or importance."
+  },
+  "fatal": {
+    "pos": "adjective",
+    "definition": "Causing death."
+  },
+  "float": {
+    "pos": "verb",
+    "definition": "To stay on top of water instead of sinking."
+  },
+  "bored": {
+    "pos": "verb (past tense)",
+    "definition": "Made a hole by drilling or cutting."
+  },
+  "pagan": {
+    "pos": "adjective",
+    "definition": "Worshiping false gods instead of the true God."
+  },
+  "taxed": {
+    "pos": "verb (past tense)",
+    "definition": "Made people pay money to a ruler or government."
+  },
+  "sneer": {
+    "pos": "verb",
+    "definition": "To laugh at or show scorn for someone, often with a mocking smile."
+  },
+  "style": {
+    "pos": "noun",
+    "definition": "A particular way of doing something, such as a way of performing music. Here it goes with “Sheminith,” a musical term whose exact meaning is uncertain."
+  },
+  "frail": {
+    "pos": "adjective",
+    "definition": "Weak and easily hurt or broken."
+  },
+  "stare": {
+    "pos": "verb",
+    "definition": "To look at someone for a long time, often in a rude or unfriendly way."
+  },
+  "claws": {
+    "pos": "plural noun",
+    "definition": "Sharp, curved nails on an animal’s feet. Here they picture the power of enemies to hurt."
+  },
+  "twist": {
+    "pos": "verb",
+    "definition": "To turn and bend out of shape, as trees do in a powerful wind."
+  },
+  "pants": {
+    "pos": "verb",
+    "definition": "Breathes quickly and hard, as after running or from thirst."
+  },
+  "brute": {
+    "pos": "noun",
+    "definition": "A senseless person who acts like an animal, without thought or wisdom."
+  },
+  "snail": {
+    "pos": "noun",
+    "definition": "A small, slow, soft-bodied creature that usually carries a shell on its back. Here it pictures something that slowly melts away."
+  },
+  "belch": {
+    "pos": "verb",
+    "definition": "To let air come up noisily from the stomach through the mouth. Here it pictures people pouring out cruel words."
+  },
+  "eduth": {
+    "pos": "name",
+    "definition": "Part of Shushan Eduth, words in a psalm heading that probably name a tune. They may mean “lily of the testimony.”",
+    "note": "“Eduth” is part of the name Shushan Eduth.",
+    "check": true
+  },
+  "fence": {
+    "pos": "noun",
+    "definition": "A wall or barrier, often of wood or stones, around an area."
+  },
+  "aimed": {
+    "pos": "verb (past participle)",
+    "definition": "Pointed something, such as an arrow, at a target. Here the arrows are cruel words."
+  },
+  "wagon": {
+    "pos": "noun",
+    "definition": "A cart with wheels, pulled by animals. Here God is pictured driving a wagon that leaves plenty wherever it goes."
+  },
+  "awful": {
+    "pos": "adjective",
+    "definition": "Very terrible; causing great fear."
+  },
+  "boars": {
+    "pos": "plural noun",
+    "definition": "Wild pigs, which can be fierce and destructive."
+  },
+  "verge": {
+    "pos": "noun",
+    "definition": "The edge or point just before something happens. “On the verge of death” means close to dying."
+  },
+  "gnats": {
+    "pos": "plural noun",
+    "definition": "Tiny flying insects that swarm and often bite."
+  },
+  "extol": {
+    "pos": "verb",
+    "definition": "To praise highly."
+  },
+  "studs": {
+    "pos": "plural noun",
+    "definition": "Small round knobs or decorations, often made of metal."
+  },
+  "henna": {
+    "pos": "noun",
+    "definition": "A shrub with sweet-smelling flowers, whose leaves are used to make a reddish-brown dye."
+  },
+  "crags": {
+    "pos": "plural noun",
+    "definition": "Steep, rough rocks or cliffs."
+  },
+  "sedan": {
+    "pos": "noun",
+    "definition": "Used in “sedan chair,” a covered seat carried on poles by servants, used by kings and wealthy people."
+  },
+  "chair": {
+    "pos": "noun",
+    "definition": "A seat for one person. Here a “sedan chair” is a covered seat carried on poles."
+  },
+  "shorn": {
+    "pos": "verb (past participle)",
+    "definition": "Clipped of wool."
+  },
+  "grove": {
+    "pos": "noun",
+    "definition": "A small group of trees growing together."
+  },
+  "dirty": {
+    "pos": "adjective",
+    "definition": "Not clean; marked with dirt."
+  },
+  "latch": {
+    "pos": "noun",
+    "definition": "A small bar or catch that holds a door closed."
+  },
+  "curly": {
+    "pos": "adjective",
+    "definition": "Full of curls; growing in waves or rings."
+  },
+  "trace": {
+    "pos": "noun",
+    "definition": "A small sign or mark showing that something was there."
+  },
+  "suits": {
+    "pos": "verb",
+    "definition": "Fits or pleases. “Whatever suits his will” means whatever he wants."
+  },
+  "limbs": {
+    "pos": "plural noun",
+    "definition": "Arms and legs; here especially the legs."
+  },
+  "solve": {
+    "pos": "verb",
+    "definition": "To find the answer to a problem or puzzle."
+  },
+  "tekel": {
+    "pos": "noun",
+    "definition": "A word written on a palace wall by a mysterious hand. Daniel explained that it meant King Belshazzar had been weighed on scales and found lacking.",
+    "check": true
+  },
+  "peres": {
+    "pos": "noun",
+    "definition": "A word written on a palace wall, meaning “divided.” It showed that the king’s kingdom would be divided and given to the Medes and Persians."
+  },
+  "realm": {
+    "pos": "noun",
+    "definition": "A kingdom; the land a king rules."
+  },
+  "rapid": {
+    "pos": "adjective",
+    "definition": "Very fast; quick."
+  }
+}

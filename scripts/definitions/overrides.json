@@ -1,0 +1,64 @@
+{
+  "catle": { "misspellingOf": "cattle" },
+  "layed": { "misspellingOf": "lay" },
+  "litte": { "misspellingOf": "little" },
+  "peope": { "misspellingOf": "people" },
+  "plams": { "misspellingOf": "palms" },
+  "scoll": { "misspellingOf": "scroll" },
+  "seige": { "misspellingOf": "siege" },
+  "unitl": { "misspellingOf": "until" },
+  "wiill": { "misspellingOf": "will" },
+  "wiith": { "misspellingOf": "with" },
+  "yaweh": { "misspellingOf": "Yahweh", "lookup": "yahweh" },
+  "alter": { "misspellingOf": "altar", "lookup": "altar" },
+
+  "aleph": {
+    "at": "PSA 119:1",
+    "title": "Aleph",
+    "partOfSpeech": "noun",
+    "definition": "Aleph is the first letter of the Hebrew alphabet.",
+    "notes": [
+      "In Psalm 119, “ALEPH” is the heading over verses 1–8. The psalm has 22 sections, one for each letter of the Hebrew alphabet, and in Hebrew every verse of a section begins with that section’s letter."
+    ]
+  },
+  "gimel": {
+    "at": "PSA 119:17",
+    "title": "Gimel",
+    "partOfSpeech": "noun",
+    "definition": "Gimel is the third letter of the Hebrew alphabet.",
+    "notes": [
+      "In Psalm 119, “GIMEL” is the heading over verses 17–24. The psalm has 22 sections, one for each letter of the Hebrew alphabet, and in Hebrew every verse of a section begins with that section’s letter."
+    ]
+  },
+  "zayin": {
+    "at": "PSA 119:49",
+    "title": "Zayin",
+    "partOfSpeech": "noun",
+    "definition": "Zayin is the seventh letter of the Hebrew alphabet.",
+    "notes": [
+      "In Psalm 119, “ZAYIN” is the heading over verses 49–56. The psalm has 22 sections, one for each letter of the Hebrew alphabet, and in Hebrew every verse of a section begins with that section’s letter."
+    ]
+  },
+  "verse": {
+    "at": "1SA 13:1",
+    "partOfSpeech": "noun",
+    "definition": "A verse is one of the short, numbered parts that each chapter of the Bible is divided into.",
+    "notes": [
+      "In this edition of the ULT, “verse” appears only in a translator’s footnote to this verse. The footnote says that some ancient versions leave this verse out entirely."
+    ]
+  },
+
+  "liers": {
+    "partOfSpeech": "noun",
+    "definition": "People who lie down. In this verse it is the second half of “male-liers,” a very literal translation of a Greek word for men who have sexual relations with other men."
+  },
+
+  "jegar": { "auto": false },
+  "dutha": { "auto": false },
+  "elohe": { "auto": false },
+  "mount": { "auto": false },
+  "hamon": { "auto": false },
+  "forum": {
+    "notes": ["“Forum” is part of the name the Forum of Appius."]
+  }
+}

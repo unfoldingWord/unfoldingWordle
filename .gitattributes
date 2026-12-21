@@ -1,0 +1,4 @@
+# Built by scripts/definitions/build-definitions.mjs: GitHub collapses these in
+# pull request diffs. Review scripts/definitions/drafted.json and
+# overrides.json instead.
+public/definitions/** linguist-generated=true

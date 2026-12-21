@@ -2,6 +2,7 @@ import { InformationCircleIcon } from '@heroicons/react/24/outline'
 import { ChartBarIcon } from '@heroicons/react/24/outline'
 import { useState, useEffect } from 'react'
 import { Alert } from './components/alerts/Alert'
+import { DefinitionPanel } from './components/definition/DefinitionPanel'
 import { Grid } from './components/grid/Grid'
 import { Keyboard } from './components/keyboard/Keyboard'
 import { AboutModal } from './components/modals/AboutModal'
@@ -168,6 +169,7 @@ function App() {
         />
       </div>
       <Grid guesses={guesses} currentGuess={currentGuess} />
+      {(isGameWon || isGameLost) && <DefinitionPanel word={solution} />}
       <Keyboard
         onChar={onChar}
         onDelete={onDelete}
