@@ -42,10 +42,7 @@ test('a preview game shows the definition but leaves the saved game and stats al
   expect(screen.getByText(/this game isn’t saved/)).toBeInTheDocument()
   type(word)
 
-  expect(fetch).toHaveBeenCalledWith(
-    `/definitions/${word.toLowerCase()}.json`,
-    expect.anything()
-  )
+  expect(fetch).toHaveBeenCalledWith(`/definitions/${word.toLowerCase()}.json`)
   expect(localStorage.getItem('gameState')).toBe(savedGame)
   expect(localStorage.getItem('gameStats')).toBe(savedStats)
 })
