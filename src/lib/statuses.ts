@@ -1,4 +1,4 @@
-import { solution } from './words'
+import { solution } from './game'
 
 export type CharStatus = 'absent' | 'present' | 'correct'
 

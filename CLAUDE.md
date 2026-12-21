@@ -57,6 +57,9 @@ React 19, Vite 8, TypeScript 7, Tailwind CSS 4, Headless UI 2, Vitest 5. Node 24
 (`.nvmrc`, and `NODE_VERSION` in `netlify.toml`). npm only; there's no yarn.lock.
 
 - `npm start`: dev server on http://localhost:3000
+  - Add `?word=<word>` (any word in the list) to play that word instead, to see
+    how it looks once the puzzle is over. Dev server only: a preview game isn't
+    saved and doesn't change stats (`src/lib/game.ts`). Production ignores it.
 - `npm test`: Vitest, including the word-of-the-day guard
 - `npm run build`: type-check, then build to `build/` (Netlify's publish dir)
 - `npm run lint` / `npm run fix`: Prettier
