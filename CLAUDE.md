@@ -41,12 +41,25 @@ Guard rails:
   to decide that explicitly. The change must keep every past and current day's
   word the same (for example, a switch gated to a future date).
 
+## Word definitions
+
+After a game ends, `src/components/definition/DefinitionPanel.tsx` fetches
+`public/definitions/<word>.json` and shows it between the board and keyboard.
+Those files are generated: edit `scripts/definitions/drafted.json` or
+`overrides.json`, then run `node scripts/definitions/build-definitions.mjs`
+(see `scripts/definitions/README.md`). The word list came from ULT **release
+32** (December 2021), which has typos such as `catle`; files keep the list's
+spelling. `src/lib/definitions.test.ts` checks every word has a complete file.
+
 ## Stack and commands
 
 React 19, Vite 8, TypeScript 7, Tailwind CSS 4, Headless UI 2, Vitest 5. Node 24
 (`.nvmrc`, and `NODE_VERSION` in `netlify.toml`). npm only; there's no yarn.lock.
 
 - `npm start`: dev server on http://localhost:3000
+  - Add `?word=<word>` (any word in the list) to play that word instead, to see
+    how it looks once the puzzle is over. Dev server only: a preview game isn't
+    saved and doesn't change stats (`src/lib/game.ts`). Production ignores it.
 - `npm test`: Vitest, including the word-of-the-day guard
 - `npm run build`: type-check, then build to `build/` (Netlify's publish dir)
 - `npm run lint` / `npm run fix`: Prettier

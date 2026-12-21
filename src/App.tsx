@@ -2,13 +2,15 @@ import { InformationCircleIcon } from '@heroicons/react/24/outline'
 import { ChartBarIcon } from '@heroicons/react/24/outline'
 import { useState, useEffect } from 'react'
 import { Alert } from './components/alerts/Alert'
+import { DefinitionPanel } from './components/definition/DefinitionPanel'
 import { Grid } from './components/grid/Grid'
 import { Keyboard } from './components/keyboard/Keyboard'
 import { AboutModal } from './components/modals/AboutModal'
 import { InfoModal } from './components/modals/InfoModal'
 import { StatsModal } from './components/modals/StatsModal'
 import { WIN_MESSAGES } from './constants/strings'
-import { isWordInWordList, isWinningWord, solution } from './lib/words'
+import { isWordInWordList } from './lib/words'
+import { isPreview, solution } from './lib/game'
 import { addStatsForCompletedGame, loadStats } from './lib/stats'
 import {
   loadGameStateFromLocalStorage,
@@ -29,6 +31,9 @@ function App() {
   const [isGameLost, setIsGameLost] = useState(false)
   const [successAlert, setSuccessAlert] = useState('')
   const [guesses, setGuesses] = useState<string[]>(() => {
+    if (isPreview) {
+      return []
+    }
     const loaded = loadGameStateFromLocalStorage()
     if (loaded?.solution !== solution) {
       return []
@@ -46,7 +51,9 @@ function App() {
   const [stats, setStats] = useState(() => loadStats())
 
   useEffect(() => {
-    saveGameStateToLocalStorage({ guesses, solution })
+    if (!isPreview) {
+      saveGameStateToLocalStorage({ guesses, solution })
+    }
   }, [guesses])
 
   useEffect(() => {
@@ -56,10 +63,10 @@ function App() {
       )
       setTimeout(() => {
         setSuccessAlert('')
-        setIsStatsModalOpen(true)
+        setIsStatsModalOpen(!isPreview)
       }, ALERT_TIME_MS)
     }
-    if (isGameLost) {
+    if (isGameLost && !isPreview) {
       setTimeout(() => {
         setIsStatsModalOpen(true)
       }, ALERT_TIME_MS)
@@ -94,19 +101,23 @@ function App() {
       }, ALERT_TIME_MS)
     }
 
-    const winningWord = isWinningWord(currentGuess)
+    const winningWord = currentGuess === solution
 
     if (currentGuess.length === 5 && guesses.length < 6 && !isGameWon) {
       setGuesses([...guesses, currentGuess])
       setCurrentGuess('')
 
       if (winningWord) {
-        setStats(addStatsForCompletedGame(stats, guesses.length))
+        if (!isPreview) {
+          setStats(addStatsForCompletedGame(stats, guesses.length))
+        }
         return setIsGameWon(true)
       }
 
       if (guesses.length === 5) {
-        setStats(addStatsForCompletedGame(stats, guesses.length + 1))
+        if (!isPreview) {
+          setStats(addStatsForCompletedGame(stats, guesses.length + 1))
+        }
         setIsGameLost(true)
       }
     }
@@ -167,7 +178,17 @@ function App() {
           onClick={() => setIsStatsModalOpen(true)}
         />
       </div>
+      {isPreview && (
+        <p className="mx-auto mb-4 max-w-sm rounded-md bg-blue-100 px-4 py-2 text-center text-sm text-blue-600">
+          Preview of “{solution}”: this game isn’t saved and doesn’t change your
+          stats.{' '}
+          <a href="./" className="underline">
+            Today’s game
+          </a>
+        </p>
+      )}
       <Grid guesses={guesses} currentGuess={currentGuess} />
+      {(isGameWon || isGameLost) && <DefinitionPanel word={solution} />}
       <Keyboard
         onChar={onChar}
         onDelete={onDelete}
@@ -183,8 +204,9 @@ function App() {
         handleClose={() => setIsStatsModalOpen(false)}
         guesses={guesses}
         gameStats={stats}
-        isGameLost={isGameLost}
-        isGameWon={isGameWon}
+        // a preview game has no result to count down from or share
+        isGameLost={isGameLost && !isPreview}
+        isGameWon={isGameWon && !isPreview}
         handleShare={() => {
           setSuccessAlert('Game copied to clipboard')
           return setTimeout(() => setSuccessAlert(''), ALERT_TIME_MS)
