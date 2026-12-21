@@ -50,9 +50,6 @@ export const AboutModal = ({ isOpen, handleClose }: Props) => {
         </a>{' '}
         used as a translation resource for Bible translators.
       </p>
-      <p className="mt-4 text-sm text-gray-500">
-        Click or tap a guess to see what it means.
-      </p>
       <p className="text-sm text-gray-500">
         <button
           type="button"

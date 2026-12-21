@@ -46,6 +46,10 @@ export const InfoModal = ({ isOpen, handleClose }: Props) => {
       <p className="text-sm text-gray-500">
         The letter U is not in the word in any spot.
       </p>
+
+      <p className="mt-4 text-left text-sm text-gray-500">
+        Click or tap a guess to see what it means.
+      </p>
     </BaseModal>
   )
 }
