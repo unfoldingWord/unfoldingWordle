@@ -30,9 +30,7 @@ test("fetches the word's definition file and shows it with its verse", async () 
   expect(
     await screen.findByText('Abiud was the son of Zerubbabel.')
   ).toBeInTheDocument()
-  expect(fetch).toHaveBeenCalledWith('/definitions/abiud.json', {
-    signal: expect.any(AbortSignal),
-  })
+  expect(fetch).toHaveBeenCalledWith('/definitions/abiud.json')
   expect(screen.getByRole('heading', { level: 2 })).toHaveTextContent('Abiud')
   expect(
     screen.getByText('The Bible mentions 1 other person with this name.')

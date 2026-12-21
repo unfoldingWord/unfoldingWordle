@@ -1,3 +1,4 @@
+import { QuestionMarkCircleIcon } from '@heroicons/react/24/outline'
 import { Cell } from '../grid/Cell'
 import { BaseModal } from './BaseModal'
 
@@ -45,6 +46,11 @@ export const InfoModal = ({ isOpen, handleClose }: Props) => {
       </div>
       <p className="text-sm text-gray-500">
         The letter U is not in the word in any spot.
+      </p>
+
+      <p className="mt-4 flex items-start gap-2 text-left text-sm text-gray-500">
+        <QuestionMarkCircleIcon className="h-5 w-5 shrink-0" strokeWidth={2} />
+        Click or tap a guess to see what it means and an example from the ULT.
       </p>
     </BaseModal>
   )
